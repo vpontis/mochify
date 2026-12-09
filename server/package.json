@@ -1,0 +1,23 @@
+{
+  "name": "mochify-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply mochify-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply mochify-db --remote",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "hono": "^4.7.10",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250529.0",
+    "@types/bun": "^1.2.23",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.18.0"
+  }
+}

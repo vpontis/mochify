@@ -32,3 +32,14 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Finder (MacOS) folder config
 .DS_Store
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+ios/.build/
+ios/Mochify/App/GeneratedConfig.swift

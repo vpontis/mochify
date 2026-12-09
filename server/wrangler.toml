@@ -1,0 +1,21 @@
+name = "mochify-server"
+account_id = "6376d027e1e69efdaae0503c45d6e583"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+routes = [
+  { pattern = "learn.pont.is", custom_domain = true }
+]
+
+[vars]
+DEFAULT_USER_ID = "victor"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mochify-db"
+database_id = "e4c7aa09-17af-48b9-960f-a0c6386bb8d2"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "AUDIO_BUCKET"
+bucket_name = "mochify-audio"
