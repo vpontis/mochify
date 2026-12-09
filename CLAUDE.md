@@ -12,9 +12,28 @@ TypeScript client and CLI for [Mochi](https://mochi.cards) flashcards. Currently
 
 **Core API Client:**
 
-- `utils/mochi-client.ts` - Mochi API client and CLI
+- `utils/mochi-client.ts` - Legacy Mochi API client and CLI
+- `utils/server-client.ts` - Client for our Cloudflare Worker (`https://learn.pont.is`)
 - `utils/fetch-json.ts` - HTTP utility with Zod validation
 - `utils.ts` - Utilities (dedent)
+
+**Cloudflare Backend (`server/`):**
+
+- Cloudflare Worker (Hono + Zod + D1 `mochify-db` + R2 `mochify-audio`), deployed at `https://learn.pont.is`
+- `bun test --cwd server && bun run --cwd server typecheck`
+- `mochify-audio` R2 bucket is managed in `../pont.is/terraform/main.tf`
+
+**Native UIKit iOS App (`ios/`, bundle ID `pontis.learn`, iOS 26+):**
+
+- Local-first SQLite via `GRDB.swift` + FTS5 + FSRS-5 (`FSRSScheduler.swift`)
+- Build/install/launch scripts in `bin/ios/` (`bun run ios:device`, `bun bin/ios/run.ts --device "18 Pro"`, `bun run ios:sim`)
+- `bin/ios/run.ts` injects `MOCHIFY_SERVER_URL` and `MOCHIFY_API_TOKEN` from `.env` into gitignored `ios/Mochify/App/GeneratedConfig.swift` at build time
+- **UI conventions:**
+  - Pure UIKit (native iOS 26 `UITabBarController` with `UITab` + `UISearchTab`, `UINavigationController` in every tab so iPhone Duo folded & unfolded layouts work cleanly)
+  - For "More" / overflow buttons, always use SF Symbol `"ellipsis"` (three dots without a circle — never `"ellipsis.circle"`, since iOS 26 glass nav buttons already provide the circular chrome)
+  - Keep card styling restrained — plain text on the page rather than nested boxes/containers; use reusable `PillView` for status/count pills
+  - No in-app card editing or progress reset (cards are authored/curated outside the app via CLI)
+  - Audio plays at `0.88×` rate via `AVAudioPlayer` from ElevenLabs clips cached from R2 (`vocab/generate-audio.ts`, mixed Swedish voices in `ELEVENLABS_VOICE_IDS`)
 
 **Swedish Vocabulary:**
 

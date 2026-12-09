@@ -3,6 +3,10 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "ios:device": "bun bin/ios/run.ts --device",
+    "ios:sim": "bun bin/ios/run.ts"
+  },
   "devDependencies": {
     "@types/bun": "1.2.23",
     "@typescript/native-preview": "7.0.0-dev.20251001.1",

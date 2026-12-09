@@ -1,0 +1,329 @@
+#!/usr/bin/env bun
+/**
+ * Build, install, and launch Mochify (pontis.learn) on a physical iPhone or iOS Simulator.
+ *
+ * Usage:
+ *   bun bin/ios/run.ts --device                  # Build, install & launch on connected iPhone
+ *   bun bin/ios/run.ts --device "Victor"         # Target a specific device by name/UDID/iOS version
+ *   bun bin/ios/run.ts --device --build-only     # Build for device without installing
+ *   bun bin/ios/run.ts                           # Build, install & launch on Simulator
+ *   bun bin/ios/run.ts --clean                   # Wipe DerivedData before building
+ */
+
+import { existsSync, readFileSync } from "node:fs";
+import { chmod, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { homedir, tmpdir } from "node:os";
+import { basename, dirname, join } from "node:path";
+import { Command } from "commander";
+import { $ } from "bun";
+import { getPhysicalDevice, runDevicectl } from "./physical-device";
+import { xcodebuildEnv } from "./xcodebuild-env";
+
+const REPO_ROOT = dirname(dirname(dirname(import.meta.path)));
+const PROJECT_PATH = join(REPO_ROOT, "ios", "Mochify.xcodeproj");
+const SCHEME = "Mochify";
+const APP_NAME = "Mochify.app";
+const BUNDLE_ID = "pontis.learn";
+const DERIVED_DATA_PATH = join(homedir(), ".xcode-derived-data", "mochify-ios");
+const SOURCE_PACKAGES_PATH = join(
+  homedir(),
+  ".xcode-source-packages",
+  "mochify-ios",
+);
+const ASC_ISSUER_ID = "6edae36a-d551-4b6e-a894-9f8912e8c649";
+
+function readEnvFile(path: string): Record<string, string> {
+  if (!existsSync(path)) return {};
+  const out: Record<string, string> = {};
+  for (const line of readFileSync(path, "utf8").split("\n")) {
+    const m = line.match(/^(?:export\s+)?([A-Z0-9_]+)=(.+)$/);
+    if (m) {
+      out[m[1]!] = m[2]!.trim().replace(/^["']|["']$/g, "");
+    }
+  }
+  return out;
+}
+
+async function prepareAscAuthArgs(): Promise<{
+  args: string[];
+  cleanup: () => Promise<void>;
+}> {
+  const monoEnv = readEnvFile(join(homedir(), "Developer/mono/infra/.env.local"));
+  const keyId =
+    process.env.APP_STORE_CONNECT_KEY_ID ?? monoEnv.APP_STORE_CONNECT_KEY_ID;
+  const rawKey =
+    process.env.APP_STORE_CONNECT_PRIVATE_KEY ??
+    monoEnv.APP_STORE_CONNECT_PRIVATE_KEY;
+
+  if (!keyId || !rawKey) {
+    return { args: [], cleanup: async () => {} };
+  }
+
+  const dir = await mkdtemp(join(tmpdir(), "mochify-asc-"));
+  const keyPath = join(dir, `AuthKey_${keyId}.p8`);
+  await writeFile(keyPath, rawKey.replace(/\\n/g, "\n"));
+  await chmod(keyPath, 0o600);
+
+  return {
+    args: [
+      "-authenticationKeyPath",
+      keyPath,
+      "-authenticationKeyID",
+      keyId,
+      "-authenticationKeyIssuerID",
+      ASC_ISSUER_ID,
+    ],
+    cleanup: async () => {
+      await rm(dir, { recursive: true, force: true });
+    },
+  };
+}
+
+const formatDuration = (ms: number): string =>
+  ms < 1000 ? `${ms}ms` : `${(ms / 1000).toFixed(1)}s`;
+
+async function resolveSimulatorUDID(
+  preferredName?: string,
+): Promise<{ udid: string; name: string }> {
+  const jsonText =
+    await $`xcrun simctl list devices available -j`.quiet().text();
+  const parsed = JSON.parse(jsonText) as {
+    devices: Record<
+      string,
+      Array<{ udid: string; name: string; state: string; isAvailable: boolean }>
+    >;
+  };
+
+  const iosRuntimes = Object.entries(parsed.devices)
+    .filter(([runtime]) => runtime.includes("SimRuntime.iOS"))
+    .sort(([a], [b]) => b.localeCompare(a));
+
+  if (preferredName) {
+    const wanted = preferredName.toLowerCase();
+    for (const [, list] of iosRuntimes) {
+      const exact = list.find(
+        (d) => d.isAvailable && (d.name.toLowerCase() === wanted || d.udid.toLowerCase() === wanted),
+      );
+      if (exact) return { udid: exact.udid, name: exact.name };
+    }
+    for (const [, list] of iosRuntimes) {
+      const sub = list.find(
+        (d) => d.isAvailable && d.name.toLowerCase().includes(wanted),
+      );
+      if (sub) return { udid: sub.udid, name: sub.name };
+    }
+  }
+
+  for (const [, list] of iosRuntimes) {
+    const booted = list.find((d) => d.state === "Booted" && d.isAvailable);
+    if (booted) return { udid: booted.udid, name: booted.name };
+  }
+
+  for (const [, list] of iosRuntimes) {
+    const iphone = list.find(
+      (d) => d.isAvailable && d.name.includes("iPhone"),
+    );
+    if (iphone) return { udid: iphone.udid, name: iphone.name };
+  }
+
+  console.error("❌ No available iOS Simulator found.");
+  process.exit(1);
+}
+
+async function writeGeneratedConfig(): Promise<void> {
+  const rootEnv = readEnvFile(join(REPO_ROOT, ".env"));
+  const serverURL =
+    process.env.MOCHIFY_SERVER_URL ?? rootEnv.MOCHIFY_SERVER_URL ?? "";
+  const apiToken =
+    process.env.MOCHIFY_API_TOKEN ?? rootEnv.MOCHIFY_API_TOKEN ?? "";
+
+  const escape = (s: string) => s.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  const outPath = join(
+    REPO_ROOT,
+    "ios",
+    "Mochify",
+    "App",
+    "GeneratedConfig.swift",
+  );
+  const contents = `// Auto-generated by bin/ios/run.ts from .env — do not commit.
+enum GeneratedConfig {
+    static let serverURL = "${escape(serverURL)}"
+    static let apiToken = "${escape(apiToken)}"
+}
+`;
+  await writeFile(outPath, contents);
+}
+
+async function runXcodebuild(opts: {
+  destination: string;
+  configuration: string;
+  device: boolean;
+}): Promise<void> {
+  await writeGeneratedConfig();
+  const start = Date.now();
+  const ascAuth = opts.device
+    ? await prepareAscAuthArgs()
+    : { args: [], cleanup: async () => {} };
+
+  try {
+    const args = [
+      "xcodebuild",
+      "-quiet",
+      "-project",
+      PROJECT_PATH,
+      "-scheme",
+      SCHEME,
+      "-destination",
+      opts.destination,
+      "-configuration",
+      opts.configuration,
+      "-sdk",
+      opts.device ? "iphoneos" : "iphonesimulator",
+      "-derivedDataPath",
+      DERIVED_DATA_PATH,
+      "-clonedSourcePackagesDirPath",
+      SOURCE_PACKAGES_PATH,
+      "-packageAuthorizationProvider",
+      "netrc",
+      ...(opts.device
+        ? ["-allowProvisioningUpdates", "-allowProvisioningDeviceRegistration", ...ascAuth.args]
+        : []),
+      "-skipPackagePluginValidation",
+      "-skipMacroValidation",
+      "COMPILER_INDEX_STORE_ENABLE=NO",
+      "ONLY_ACTIVE_ARCH=YES",
+      "GCC_GENERATE_DEBUGGING_SYMBOLS=NO",
+      "build",
+    ];
+
+    console.log(
+      `🔨 Building ${SCHEME} (${opts.configuration}, ${opts.device ? "device" : "simulator"})...`,
+    );
+
+    const proc = Bun.spawn(args, {
+      cwd: REPO_ROOT,
+      env: xcodebuildEnv(),
+      stdout: "inherit",
+      stderr: "inherit",
+    });
+
+    const exitCode = await proc.exited;
+    if (exitCode !== 0) {
+      console.error(`❌ xcodebuild failed with exit code ${exitCode}`);
+      process.exit(exitCode);
+    }
+
+    console.log(`✅ Built ${APP_NAME} (${formatDuration(Date.now() - start)})`);
+  } finally {
+    await ascAuth.cleanup();
+  }
+}
+
+async function main() {
+  const program = new Command();
+  program
+    .name("ios-run")
+    .description("Build, install, and launch Mochify on iPhone or Simulator")
+    .option("-d, --device [specifier]", "Build and run on a connected iPhone")
+    .option("-s, --sim <name>", "Target a specific iOS Simulator by name or UDID")
+    .option("-c, --configuration <config>", "Build configuration", "Debug")
+    .option("--build-only", "Build without installing or launching")
+    .option("--no-launch", "Install without launching")
+    .option("--clean", "Clean DerivedData before building")
+    .action(async (options) => {
+      const totalStart = Date.now();
+      const isDevice = Boolean(options.device);
+      const deviceSpecifier =
+        typeof options.device === "string" ? options.device : undefined;
+      const configuration: string = options.configuration;
+
+      if (options.clean && existsSync(DERIVED_DATA_PATH)) {
+        console.log(`🧹 Cleaning ${DERIVED_DATA_PATH}...`);
+        await $`rm -rf ${DERIVED_DATA_PATH}`.quiet();
+      }
+
+      const deviceId = isDevice
+        ? await getPhysicalDevice(deviceSpecifier)
+        : undefined;
+      const sim = !isDevice ? await resolveSimulatorUDID(options.sim) : undefined;
+
+      if (sim) {
+        console.log(`📱 Using simulator: ${sim.name} (${sim.udid})`);
+      }
+
+      const destination = deviceId
+        ? `platform=iOS,id=${deviceId}`
+        : `platform=iOS Simulator,id=${sim!.udid}`;
+
+      await runXcodebuild({
+        destination,
+        configuration,
+        device: isDevice,
+      });
+
+      if (options.buildOnly) {
+        console.log(`🎉 Done (${formatDuration(Date.now() - totalStart)})`);
+        return;
+      }
+
+      const sdk = isDevice ? "iphoneos" : "iphonesimulator";
+      const appPath = join(
+        DERIVED_DATA_PATH,
+        "Build",
+        "Products",
+        `${configuration}-${sdk}`,
+        APP_NAME,
+      );
+
+      if (!existsSync(appPath)) {
+        console.error(`❌ Built app not found at ${appPath}`);
+        process.exit(1);
+      }
+
+      if (deviceId) {
+        const installStart = Date.now();
+        await runDevicectl({
+          args: ["install", "app", "--device", deviceId, appPath],
+          failureMessage: "Failed to install app on iPhone",
+        });
+        console.log(
+          `📦 Installed ${basename(appPath)} on iPhone (${formatDuration(Date.now() - installStart)})`,
+        );
+
+        if (options.launch !== false) {
+          const launchStart = Date.now();
+          await runDevicectl({
+            args: [
+              "process",
+              "launch",
+              "--terminate-existing",
+              "--device",
+              deviceId,
+              BUNDLE_ID,
+            ],
+            failureMessage: "Failed to launch app on iPhone",
+          });
+          console.log(
+            `🚀 Launched ${BUNDLE_ID} on iPhone (${formatDuration(Date.now() - launchStart)})`,
+          );
+        }
+      } else if (sim) {
+        await $`xcrun simctl boot ${sim.udid}`.quiet().nothrow();
+        await $`open -a Simulator`.quiet().nothrow();
+        await $`xcrun simctl install ${sim.udid} ${appPath}`.quiet();
+        console.log(`📦 Installed ${basename(appPath)} on simulator`);
+        if (options.launch !== false) {
+          await $`xcrun simctl launch --terminate-running-process ${sim.udid} ${BUNDLE_ID}`.quiet();
+          console.log(`🚀 Launched ${BUNDLE_ID} on simulator`);
+        }
+      }
+
+      console.log(`🎉 Done (${formatDuration(Date.now() - totalStart)} total)`);
+    });
+
+  await program.parseAsync();
+}
+
+if (import.meta.main) {
+  await main();
+}
