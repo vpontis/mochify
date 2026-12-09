@@ -1,0 +1,3536 @@
+[
+  {
+    "word": "viss",
+    "english": "certain, specific",
+    "examples": "I vissa fall är det möjligt.\n(In certain cases it is possible.)\n\nHan har en viss charm.\n(He has a certain charm.)",
+    "audio": "I vissa fall är det möjligt. Han har en viss charm.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective; visst (neuter), vissa (plural)",
+    "mochiId": "j6U46w5l"
+  },
+  {
+    "word": "dock",
+    "english": "however, though",
+    "examples": "Det är dyrt, dock värt det.\n(It is expensive, however worth it.)\n\nJag förstår dock inte varför.\n(I do not understand why, though.)",
+    "audio": "Det är dyrt, dock värt det. Jag förstår dock inte varför.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/conjunction",
+    "mochiId": "S2T1azYM"
+  },
+  {
+    "word": "egen",
+    "english": "own",
+    "examples": "Hon har sin egen lägenhet.\n(She has her own apartment.)\n\nVar och en får göra sitt eget val.\n(Everyone gets to make their own choice.)",
+    "audio": "Hon har sin egen lägenhet. Var och en får göra sitt eget val.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective; eget (neuter), egna (plural)",
+    "mochiId": "f842h3VR"
+  },
+  {
+    "word": "fram",
+    "english": "forward, forth",
+    "examples": "Kom fram till mig.\n(Come forward to me.)\n\nHan tog fram en bok.\n(He took out a book.)",
+    "audio": "Kom fram till mig. Han tog fram en bok.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/particle",
+    "mochiId": "DbdZZtZ1"
+  },
+  {
+    "word": "söka",
+    "english": "to seek; to search; to apply (for)",
+    "examples": "Jag måste söka jobb snart.\n(I need to apply for jobs soon.)\n\nVi söker efter nycklarna i hallen.\n(We are searching for the keys in the hallway.)",
+    "audio": "Jag måste söka jobb snart. Vi söker efter nycklarna i hallen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "söka/söker/sökte/sökt (verb); söka efter + noun (search); söka jobb; söka till X (apply)",
+    "imageHint": "Open laptop, job application form, scattered keys on table",
+    "mochiId": "hPXyUExt"
+  },
+  {
+    "word": "länge",
+    "english": "long (time)",
+    "examples": "Hur länge stannar du?\n(How long are you staying?)\n\nJag har väntat länge.\n(I have waited long.)",
+    "audio": "Hur länge stannar du? Jag har väntat länge.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; längre (comparative), längst (superlative)",
+    "mochiId": "K0t54Cth"
+  },
+  {
+    "word": "ligga",
+    "english": "lie; be situated/located",
+    "examples": "Boken ligger på bordet.\n(The book is on the table.)\n\nGöteborg ligger på västkusten.\n(Gothenburg is on the west coast.)",
+    "audio": "Boken ligger på bordet. Göteborg ligger på västkusten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ligga/ligger/låg/legat (irregular verb)",
+    "imageHint": "Book lying on wooden table beside window light",
+    "mochiId": "k3SNz5HE"
+  },
+  {
+    "word": "både",
+    "english": "both",
+    "examples": "Både du och jag vet det.\n(Both you and I know it.)\n\nHon talar både svenska och engelska.\n(She speaks both Swedish and English.)",
+    "audio": "Både du och jag vet det. Hon talar både svenska och engelska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "conjunction; både...och (both...and)",
+    "mochiId": "nLUIlvA0"
+  },
+  {
+    "word": "lägga",
+    "english": "lay; put (down); apply; add",
+    "examples": "Kan du lägga boken på bordet?\n(Can you put the book on the table?)\n\nJag ska lägga mig tidigt ikväll.\n(I'm going to go to bed early tonight.)",
+    "audio": "Kan du lägga boken på bordet? Jag ska lägga mig tidigt ikväll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "lägger/lade (la)/lagt (irregular verb)",
+    "imageHint": "Book placed on table near bed and lamp",
+    "mochiId": "H70fvxGB"
+  },
+  {
+    "word": "antal",
+    "english": "number, amount",
+    "examples": "Det finns ett stort antal böcker på biblioteket.\n(There are a large number of books in the library.)\n\nVi behöver veta det exakta antalet deltagare.\n(We need to know the exact number of participants.)",
+    "audio": "Det finns ett stort antal böcker på biblioteket. Vi behöver veta det exakta antalet deltagare.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett antal, antalet, antal (neuter noun); plural same as singular",
+    "imageHint": "A collection of various books on a library shelf.",
+    "mochiId": "RAV1r5tD"
+  },
+  {
+    "word": "redan",
+    "english": "already",
+    "examples": "Jag har redan ätit.\n(I've already eaten.)\n\nÄr du redan här?\n(Are you here already?)",
+    "audio": "Jag har redan ätit. Är du redan här?",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "IkVn9YXc",
+    "notes": "Adverb - 'already'"
+  },
+  {
+    "word": "aldrig",
+    "english": "never",
+    "examples": "Jag glömmer aldrig.\n(I never forget.)\n\nAldrig mer!\n(Never again!)",
+    "audio": "Jag glömmer aldrig. Aldrig mer!",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "C3jhj9f3",
+    "notes": "Never; stronger than 'inte'"
+  },
+  {
+    "word": "ofta",
+    "english": "often; frequently",
+    "examples": "Jag tränar ofta på morgonen.\n(I often work out in the morning.)\n\nDet regnar ofta här på hösten.\n(It often rains here in autumn.)",
+    "audio": "Jag tränar ofta på morgonen. Det regnar ofta här på hösten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable)",
+    "imageHint": "Calendar with many marked days, recurring clock alarms",
+    "mochiId": "piQXY5xh"
+  },
+  {
+    "word": "varje",
+    "english": "every, each",
+    "examples": "Varje dag är en ny början.\n(Every day is a new beginning.)\n\nJag läser varje kväll.\n(I read every evening.)",
+    "audio": "Varje dag är en ny början. Jag läser varje kväll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "determiner; invariable",
+    "mochiId": "tyh3kkbY"
+  },
+  {
+    "word": "anse",
+    "english": "consider, regard",
+    "examples": "Jag anser att det är viktigt att lära sig språk.\n(I consider it important to learn languages.)\n\nMånga anser att boken är en klassiker.\n(Many regard the book as a classic.)",
+    "audio": "Jag anser att det är viktigt att lära sig språk. Många anser att boken är en klassiker.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "anser/ansåg/ansett (irregular verb)",
+    "imageHint": "A serene landscape with a mountain and a lake reflecting the sky",
+    "mochiId": "5MXPd5Ey"
+  },
+  {
+    "word": "öva",
+    "english": "practice; rehearse",
+    "examples": "Jag övar svenska varje dag.\n(I practice Swedish every day.)\n\nBandet övar inför konserten.\n(The band is rehearsing before the concert.)",
+    "audio": "Jag övar svenska varje dag. Bandet övar inför konserten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "öva/övar/övade/övat (verb); Vanligt: öva något; öva på (att...); öva inför; öva in.",
+    "imageHint": "Metronome and sheet music in quiet practice room",
+    "mochiId": "WEO7vJxY"
+  },
+  {
+    "word": "lag",
+    "english": "law, team",
+    "examples": "Det finns en ny lag om miljöskydd.\n(There is a new law on environmental protection.)\n\nFotbollslaget vann matchen igår.\n(The football team won the match yesterday.)",
+    "audio": "Det finns en ny lag om miljöskydd. Fotbollslaget vann matchen igår.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en lag, lagen, lagar (common noun); also means 'team'",
+    "imageHint": "A courtroom with legal books and a soccer field with goalposts",
+    "mochiId": "sT8bQRNh"
+  },
+  {
+    "word": "slag",
+    "english": "blow, strike, hit, type, kind",
+    "examples": "Han fick ett slag i ansiktet.\n(He received a blow to the face.)\n\nDet finns många olika slag av frukter på marknaden.\n(There are many different kinds of fruits on the market.)",
+    "audio": "Han fick ett slag i ansiktet. Det finns många olika slag av frukter på marknaden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett slag, slaget, slag (neuter noun); plural same as singular",
+    "imageHint": "A close-up of a fruit market display with various types of fruits.",
+    "mochiId": "2UB1RZ2I"
+  },
+  {
+    "word": "tal",
+    "english": "speech; number",
+    "examples": "Hon höll ett tal på bröllopet.\n(She gave a speech at the wedding.)\n\nVilket tal kommer efter nio?\n(Which number comes after nine?)",
+    "audio": "Hon höll ett tal på bröllopet. Vilket tal kommer efter nio?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett tal, talet, tal, talen (neuter noun); Plural=tal. Also used in '-talet': 1990-talet = the 1990s.",
+    "imageHint": "Empty podium and microphone before chalkboard with numbers",
+    "mochiId": "1P8p2Vp6"
+  },
+  {
+    "word": "nog",
+    "english": "enough; probably",
+    "examples": "Det är nog sant.\n(It is probably true.)\n\nJag har fått nog.\n(I have had enough.)",
+    "audio": "Det är nog sant. Jag har fått nog.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; modal particle",
+    "mochiId": "M0wfmgEW"
+  },
+  {
+    "word": "varför",
+    "english": "why",
+    "examples": "Varför är du sen?\n(Why are you late?)\n\nVarför måste vi gå nu?\n(Why do we have to go now?)",
+    "audio": "Varför är du sen? Varför måste vi gå nu?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "oböjligt frågeadverb",
+    "imageHint": "Blackboard with large question mark and varför chalked",
+    "mochiId": "Loo6Muo1"
+  },
+  {
+    "word": "handla",
+    "english": "to shop, to act",
+    "examples": "Jag ska handla mat på affären.\n(I am going to shop for groceries at the store.)\n\nVi måste handla snabbt innan affären stänger.\n(We need to act quickly before the store closes.)",
+    "audio": "Jag ska handla mat på affären. Vi måste handla snabbt innan affären stänger.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "handlar/handlade/handlat (regular verb)",
+    "imageHint": "A grocery store aisle filled with various food items.",
+    "mochiId": "Tp85XHaj"
+  },
+  {
+    "word": "bild",
+    "english": "image; picture; photo; impression",
+    "examples": "Kan du skicka bilden från igår?\n(Can you send the picture from yesterday?)\n\nBoken ger en tydlig bild av historien.\n(The book gives a clear picture of the history.)",
+    "audio": "Kan du skicka bilden från igår? Boken ger en tydlig bild av historien.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en bild, bilden, bilder, bilderna (common noun); Literal (photos, images) and figurative ('en bild av').",
+    "imageHint": "Framed photo on wall beside landscape painting",
+    "mochiId": "QQxuc2Ct"
+  },
+  {
+    "word": "öka",
+    "english": "increase, raise",
+    "examples": "Vi behöver öka produktionen för att möta efterfrågan.\n(We need to increase production to meet demand.)\n\nHon vill öka sin kunskap om svenska språket.\n(She wants to increase her knowledge of the Swedish language.)",
+    "audio": "Vi behöver öka produktionen för att möta efterfrågan. Hon vill öka sin kunskap om svenska språket.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ökar/ökade/ökat (regular verb)",
+    "imageHint": "A graph showing an upward trend with arrows and numbers",
+    "mochiId": "P6uY5dG2"
+  },
+  {
+    "word": "därför",
+    "english": "therefore, that is why",
+    "examples": "Det regnar, därför stannar jag hemma.\n(It is raining, therefore I stay home.)\n\nDärför att jag ville det.\n(Because I wanted to.)",
+    "audio": "Det regnar, därför stannar jag hemma. Därför att jag ville det.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; därför att (because)",
+    "mochiId": "2ENymN6x"
+  },
+  {
+    "word": "sen",
+    "english": "late; then",
+    "examples": "Du är sen igen.\n(You are late again.)\n\nFörst äter vi, sen går vi.\n(First we eat, then we go.)",
+    "audio": "Du är sen igen. Först äter vi, sen går vi.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective/adverb; sent (neuter), sena (plural); colloquial for sedan",
+    "mochiId": "GQricw9G"
+  },
+  {
+    "word": "hos",
+    "english": "at, with (someones place)",
+    "examples": "Jag bor hos mina föräldrar.\n(I live with my parents.)\n\nVi träffas hos dig.\n(We meet at your place.)",
+    "audio": "Jag bor hos mina föräldrar. Vi träffas hos dig.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition",
+    "mochiId": "PbdmcrFy"
+  },
+  {
+    "word": "alltid",
+    "english": "always; at all times",
+    "examples": "Hon kommer alltid i tid.\n(She always arrives on time.)\n\nDet är inte alltid lätt.\n(It is not always easy.)",
+    "audio": "Hon kommer alltid i tid. Det är inte alltid lätt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable)",
+    "imageHint": "Calendar with every day highlighted, sun rising daily",
+    "mochiId": "vMnGOn0k"
+  },
+  {
+    "word": "skapa",
+    "english": "create",
+    "examples": "Hon vill skapa en ny app.\n(She wants to create a new app.)\n\nKonstnären skapade ett fantastiskt verk.\n(The artist created a fantastic piece.)",
+    "audio": "Hon vill skapa en ny app. Konstnären skapade ett fantastiskt verk.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "skapar/skapade/skapat (regular verb)",
+    "imageHint": "A serene landscape with a canvas and paintbrushes, showcasing creativity.",
+    "mochiId": "ZEELFviR"
+  },
+  {
+    "word": "arbete",
+    "english": "work, job, task",
+    "examples": "Jag har mycket arbete den här veckan.\n(I have a lot of work this week.)\n\nHon söker ett nytt arbete.\n(She is looking for a new job.)",
+    "audio": "Jag har mycket arbete den här veckan. Hon söker ett nytt arbete.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett arbete, arbetet, arbeten, arbetena (neuter noun); Can mean work in general or a specific job/task.",
+    "mochiId": "whIUz5AV"
+  },
+  {
+    "word": "kapa",
+    "english": "to cut, to chop, to sever",
+    "examples": "Jag måste kapa träet för att få plats.\n(I need to cut the wood to make space.)\n\nHon kapade av den trasiga delen av klänningen.\n(She severed the broken part of the dress.)",
+    "audio": "Jag måste kapa träet för att få plats. Hon kapade av den trasiga delen av klänningen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "kapar/kapade/kapat (regular verb)",
+    "imageHint": "A wooden log being cut in half with a saw.",
+    "mochiId": "eKPTzzGG"
+  },
+  {
+    "word": "samt",
+    "english": "and, as well as",
+    "examples": "Kaffe samt te serveras.\n(Coffee as well as tea is served.)\n\nAlla barn samt vuxna är välkomna.\n(All children as well as adults are welcome.)",
+    "audio": "Kaffe samt te serveras. Alla barn samt vuxna är välkomna.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "conjunction; formal",
+    "mochiId": "G5QlS2zQ"
+  },
+  {
+    "word": "innan",
+    "english": "before",
+    "examples": "Ring mig innan du kommer.\n(Call me before you come.)\n\nInnan mötet började.\n(Before the meeting started.)",
+    "audio": "Ring mig innan du kommer. Innan mötet började.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "conjunction/preposition",
+    "mochiId": "RhgBNMLF"
+  },
+  {
+    "word": "gälla",
+    "english": "to apply, to concern, to be valid",
+    "examples": "Det gäller att vara försiktig.\n(It is important to be careful.)\n\nDenna regel gäller för alla.\n(This rule applies to everyone.)",
+    "audio": "Det gäller att vara försiktig. Denna regel gäller för alla.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "gäller/gällde/gällt (irregular verb)",
+    "imageHint": "A signpost indicating rules or regulations in a public park",
+    "mochiId": "WErhXq6H"
+  },
+  {
+    "word": "verka",
+    "english": "to seem, to appear, to act",
+    "examples": "Det verkar som om det kommer att regna.\n(It seems like it's going to rain.)\n\nHon verkar glad idag.\n(She appears happy today.)",
+    "audio": "Det verkar som om det kommer att regna. Hon verkar glad idag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "verkar/verkade/verkat (regular verb)",
+    "imageHint": "A cloudy sky with raindrops on a window, suggesting impending rain.",
+    "mochiId": "8bcc7XwS"
+  },
+  {
+    "word": "tala",
+    "english": "speak; talk",
+    "examples": "Kan vi tala senare?\n(Can we talk later?)\n\nHon talar svenska och engelska.\n(She speaks Swedish and English.)",
+    "audio": "Kan vi tala senare? Hon talar svenska och engelska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "tala/talar/talade/talat (verb); More formal than 'prata'. 'tala om' = tell/talk about.",
+    "imageHint": "Smartphone on desk with speech bubbles and microphone",
+    "mochiId": "MDoB6SEB"
+  },
+  {
+    "word": "bära",
+    "english": "to carry, to bear",
+    "examples": "Jag kan inte bära den tunga väskan.\n(I can't carry the heavy bag.)\n\nHon bär på en stor hemlighet.\n(She bears a big secret.)",
+    "audio": "Jag kan inte bära den tunga väskan. Hon bär på en stor hemlighet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "bär/bar/burit (irregular verb)",
+    "imageHint": "A person struggling to carry a large, heavy box in a dimly lit room.",
+    "mochiId": "bRXBxbmt"
+  },
+  {
+    "word": "väg",
+    "english": "road, way",
+    "examples": "Vi körde längs vägen mot Stockholm.\n(We drove along the road to Stockholm.)\n\nDet finns flera vägar att lösa problemet.\n(There are several ways to solve the problem.)",
+    "audio": "Vi körde längs vägen mot Stockholm. Det finns flera vägar att lösa problemet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en väg, vägen, vägar (common noun)",
+    "imageHint": "A winding road through a lush green forest",
+    "mochiId": "r0VmEEkF"
+  },
+  {
+    "word": "samhälle",
+    "english": "society",
+    "examples": "Samhället förändras ständigt med nya idéer och teknologier.\n(Society is constantly changing with new ideas and technologies.)\n\nDet är viktigt att vi alla bidrar till ett bättre samhälle.\n(It is important that we all contribute to a better society.)",
+    "audio": "Samhället förändras ständigt med nya idéer och teknologier. Det är viktigt att vi alla bidrar till ett bättre samhälle.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett samhälle, samhället, samhällen (neuter noun)",
+    "imageHint": "A peaceful neighborhood with houses, trees, and a park.",
+    "mochiId": "7jYTYMa1"
+  },
+  {
+    "word": "alltså",
+    "english": "thus, so, therefore",
+    "examples": "Du är sjuk, alltså bör du stanna hemma.\n(You are sick, so you should stay home.)\n\nAlltså, vad menar du?\n(So, what do you mean?)",
+    "audio": "Du är sjuk, alltså bör du stanna hemma. Alltså, vad menar du?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/conjunction",
+    "mochiId": "ydNXfEaA"
+  },
+  {
+    "word": "stad",
+    "english": "city; town",
+    "examples": "Stockholm är Sveriges största stad.\n(Stockholm is Sweden's largest city.)\n\nVi ses i stan klockan fem.\n(See you in town at five.)",
+    "audio": "Stockholm är Sveriges största stad. Vi ses i stan klockan fem.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en stad, staden, städer (common noun)",
+    "imageHint": "Scandinavian city skyline, old buildings, harbor, evening lights",
+    "mochiId": "KQBoqGDt"
+  },
+  {
+    "word": "höra",
+    "english": "hear; belong (with 'höra till')",
+    "examples": "Jag kan inte höra dig.\n(I can't hear you.)\n\nDet här hör inte hit.\n(This doesn't belong here.)",
+    "audio": "Jag kan inte höra dig. Det här hör inte hit.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "höra/hör/hörde/hört (verb)",
+    "imageHint": "Small radio on table emitting sound waves",
+    "mochiId": "SI6UHN6u"
+  },
+  {
+    "word": "innebära",
+    "english": "to mean, imply, involve",
+    "examples": "Vad innebär det?\n(What does it mean?)\n\nDet innebär mycket arbete.\n(It involves a lot of work.)",
+    "audio": "Vad innebär det? Det innebär mycket arbete.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "verb; innebär, innebar, inneburit",
+    "mochiId": "qYxDOcXJ"
+  },
+  {
+    "word": "genom att",
+    "english": "by (doing)",
+    "examples": "Hon lärde sig genom att öva.\n(She learned by practicing.)\n\nGenom att spara pengar kunde han köpa huset.\n(By saving money, he could buy the house.)",
+    "audio": "Hon lärde sig genom att öva. Genom att spara pengar kunde han köpa huset.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "prepositional phrase",
+    "mochiId": "AJoZYC0k"
+  },
+  {
+    "word": "företag",
+    "english": "company; business; enterprise",
+    "examples": "Hon startade ett eget företag förra året.\n(She started her own company last year.)\n\nVårt företag samarbetar med flera leverantörer.\n(Our company collaborates with several suppliers.)",
+    "audio": "Hon startade ett eget företag förra året. Vårt företag samarbetar med flera leverantörer.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett företag, företaget, företag, företagen (neuter noun); Plural same as singular; common in compounds (företags-).",
+    "imageHint": "Glass office building with company logo, daytime street",
+    "mochiId": "oeUPr1UF"
+  },
+  {
+    "word": "möjlighet",
+    "english": "possibility, opportunity",
+    "examples": "Det finns många möjligheter att utvecklas inom företaget.\n(There are many opportunities to develop within the company.)\n\nVi måste överväga alla möjligheter innan vi fattar ett beslut.\n(We must consider all possibilities before making a decision.)",
+    "audio": "Det finns många möjligheter att utvecklas inom företaget. Vi måste överväga alla möjligheter innan vi fattar ett beslut.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en möjlighet, möjligheten, möjligheter (common noun)",
+    "imageHint": "A serene landscape with open fields and a clear sky, symbolizing endless possibilities.",
+    "mochiId": "aaGdTWC3"
+  },
+  {
+    "word": "välja",
+    "english": "choose; select; elect",
+    "examples": "Du måste välja mellan kaffe och te.\n(You must choose between coffee and tea.)\n\nHon valde att stanna hemma.\n(She chose to stay home.)",
+    "audio": "Du måste välja mellan kaffe och te. Hon valde att stanna hemma.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "väljer/valde/valt (irregular verb)",
+    "imageHint": "Shelf of identical mugs with one marked choice",
+    "mochiId": "n7BOwDLV"
+  },
+  {
+    "word": "förstå",
+    "english": "understand, comprehend, get",
+    "examples": "Jag förstår inte vad du menar.\n(I don't understand what you mean.)\n\nNu förstår jag varför tåget var sent.\n(Now I understand why the train was late.)",
+    "audio": "Jag förstår inte vad du menar. Nu förstår jag varför tåget var sent.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "förstår/förstod/förstått (irregular verb)",
+    "imageHint": "Open instruction manual on table beside scattered tools",
+    "mochiId": "pzcIzCuE"
+  },
+  {
+    "word": "inlägg",
+    "english": "post; contribution; insert",
+    "examples": "Jag skrev ett inlägg på bloggen i morse.\n(I wrote a post on the blog this morning.)\n\nHennes inlägg i debatten var kort men tydligt.\n(Her contribution to the debate was short but clear.)",
+    "audio": "Jag skrev ett inlägg på bloggen i morse. Hennes inlägg i debatten var kort men tydligt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett inlägg, inlägget, inlägg (neuter noun)",
+    "imageHint": "Laptop screen with blog post list and icons",
+    "mochiId": "dNv7vfP9"
+  },
+  {
+    "word": "ägg",
+    "english": "egg",
+    "examples": "Jag åt ett kokt ägg till frukost.\n(I ate a boiled egg for breakfast.)\n\nVi behöver sex ägg till kakan.\n(We need six eggs for the cake.)",
+    "audio": "Jag åt ett kokt ägg till frukost. Vi behöver sex ägg till kakan.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett ägg, ägget, ägg, äggen (neuter noun)",
+    "imageHint": "Open egg carton on wooden kitchen counter",
+    "mochiId": "Xsi649eA"
+  },
+  {
+    "word": "spela",
+    "english": "play; act",
+    "examples": "Han spelar gitarr varje kväll.\n(He plays guitar every evening.)\n\nDet spelar ingen roll.\n(It doesn't matter.)",
+    "audio": "Han spelar gitarr varje kväll. Det spelar ingen roll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "spela/spelar/spelade/spelat",
+    "imageHint": "Acoustic guitar on stage with soccer ball nearby",
+    "mochiId": "Zl0SAQqq"
+  },
+  {
+    "word": "så att",
+    "english": "so that",
+    "examples": "Tala högt så att alla hör.\n(Speak loudly so that everyone hears.)\n\nJag kom tidigt så att jag kunde förbereda mig.\n(I came early so that I could prepare.)",
+    "audio": "Tala högt så att alla hör. Jag kom tidigt så att jag kunde förbereda mig.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "conjunction",
+    "mochiId": "Ib7yhdr2"
+  },
+  {
+    "word": "lika",
+    "english": "equally, alike",
+    "examples": "De är lika långa.\n(They are equally tall.)\n\nVi tänker lika.\n(We think alike.)",
+    "audio": "De är lika långa. Vi tänker lika.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/adjective",
+    "mochiId": "ngAmQGh3"
+  },
+  {
+    "word": "hitta",
+    "english": "find, locate",
+    "examples": "Jag kan inte hitta mina nycklar.\n(I can't find my keys.)\n\nVi hittade en bra restaurang igår.\n(We found a good restaurant yesterday.)",
+    "audio": "Jag kan inte hitta mina nycklar. Vi hittade en bra restaurang igår.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "hitta/hittar/hittade/hittat (regular verb)",
+    "imageHint": "Scattered keys under couch near rug",
+    "mochiId": "l71LfBvQ"
+  },
+  {
+    "word": "tag",
+    "english": "grip; hold; short while",
+    "examples": "Vänta ett tag, jag kommer strax.\n(Wait a moment, I’ll be right there.)\n\nJag försöker få tag i henne.\n(I’m trying to get hold of her.)",
+    "audio": "Vänta ett tag, jag kommer strax. Jag försöker få tag i henne.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett tag, taget, tag, tagen (neuter noun); Very common: vänta ett tag; få/ta tag i (grip/obtain).",
+    "imageHint": "hourglass and rope on wooden table",
+    "mochiId": "hZzcFwln"
+  },
+  {
+    "word": "dra",
+    "english": "pull; drag; draw; leave",
+    "examples": "Kan du dra ut sladden?\n(Can you pull out the plug?)\n\nVi måste dra nu, bussen går.\n(We have to leave now; the bus is leaving.)",
+    "audio": "Kan du dra ut sladden? Vi måste dra nu, bussen går.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "drar/drog/dragit; part: dragen/draget/dragna (irregular verb)",
+    "imageHint": "Power cord being pulled from a wall socket",
+    "mochiId": "fSSMxMvw"
+  },
+  {
+    "word": "leda",
+    "english": "to lead; to guide; to cause (lead to)",
+    "examples": "Hon leder projektet på kontoret.\n(She leads the project at the office.)\n\nBrist på sömn kan leda till misstag.\n(Lack of sleep can lead to mistakes.)",
+    "audio": "Hon leder projektet på kontoret. Brist på sömn kan leda till misstag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "leder/ledde/lett (irregular verb)",
+    "imageHint": "Wooden trail signs along forest path to cabin",
+    "mochiId": "JJxqQfQh"
+  },
+  {
+    "word": "gärna",
+    "english": "gladly, willingly, with pleasure",
+    "examples": "Jag hjälper dig gärna.\n(I'll gladly help you.)\n\nVill du gärna komma med?\n(Would you like to come along?)",
+    "audio": "Jag hjälper dig gärna. Vill du gärna komma med?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb expressing willingness or desire",
+    "mochiId": "sM7yCbNR"
+  },
+  {
+    "word": "ändå",
+    "english": "anyway, still, nevertheless",
+    "examples": "Det regnar men vi går ut ändå.\n(It's raining but we're going out anyway.)\n\nHan är trött men arbetar ändå.\n(He's tired but still working.)",
+    "audio": "Det regnar men vi går ut ändå. Han är trött men arbetar ändå.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb showing contrast",
+    "mochiId": "irhPavTc"
+  },
+  {
+    "word": "förslag",
+    "english": "proposal, suggestion",
+    "examples": "Har du något förslag på restaurang?\n(Do you have any suggestions for a restaurant?)\n\nVi lämnade in ett förslag till kommunen.\n(We submitted a proposal to the municipality.)",
+    "audio": "Har du något förslag på restaurang? Vi lämnade in ett förslag till kommunen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett förslag, förslaget, förslag, förslagen (neut.); Neuter; plural = singular; often with 'på' for options.",
+    "imageHint": "Document labelled 'Förslag' on desk with pen",
+    "mochiId": "wyIz0o2i"
+  },
+  {
+    "word": "lyckas",
+    "english": "to succeed, to manage",
+    "examples": "Jag lyckades lösa problemet.\n(I managed to solve the problem.)\n\nHon lyckas alltid med sina projekt.\n(She always succeeds with her projects.)",
+    "audio": "Jag lyckades lösa problemet. Hon lyckas alltid med sina projekt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "deponent verb (lyckas/lyckades/lyckats)",
+    "mochiId": "e0BtoBcq"
+  },
+  {
+    "word": "dessutom",
+    "english": "besides, moreover, in addition",
+    "examples": "Det är dyrt och dessutom onödigt.\n(It's expensive and moreover unnecessary.)\n\nHan kan svenska och dessutom norska.\n(He knows Swedish and Norwegian besides.)",
+    "audio": "Det är dyrt och dessutom onödigt. Han kan svenska och dessutom norska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb for adding information",
+    "mochiId": "DSKGz3gB"
+  },
+  {
+    "word": "område",
+    "english": "area; region; field; domain",
+    "examples": "Vi bor i ett lugnt område.\n(We live in a quiet area.)\n\nHon arbetar inom området hållbar energi.\n(She works in the field of sustainable energy.)",
+    "audio": "Vi bor i ett lugnt område. Hon arbetar inom området hållbar energi.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett område, området, områden, områdena (neuter noun); Used for places and abstract fields; use 'inom' for fields.",
+    "imageHint": "Map highlighting a neighborhood and surrounding park area",
+    "mochiId": "bwRX7MeU"
+  },
+  {
+    "word": "svår",
+    "english": "difficult, hard",
+    "examples": "Det här är en svår fråga.\n(This is a difficult question.)\n\nProvet var svårt, men jag klarade det.\n(The test was hard, but I passed it.)",
+    "audio": "Det här är en svår fråga. Provet var svårt, men jag klarade det.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "svår/svårt/svåra, svårare, svårast (adjective); Use svårt with ett-words and as an adverb: Det är svårt.",
+    "imageHint": "complex puzzle on desk with scattered notes",
+    "mochiId": "ddNj3UGN"
+  },
+  {
+    "word": "lära",
+    "english": "to learn, to teach",
+    "examples": "Jag lär mig svenska.\n(I'm learning Swedish.)\n\nHon lär barn att läsa.\n(She teaches children to read.)",
+    "audio": "Jag lär mig svenska. Hon lär barn att läsa.",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "3TD2bYZb",
+    "notes": "lär/lärde/lärt ('lära sig' = to learn)"
+  },
+  {
+    "word": "sätta",
+    "english": "put; set; place",
+    "examples": "Kan du sätta koppen på bordet?\n(Can you put the cup on the table?)\n\nSätt på lampan, det är mörkt.\n(Turn on the lamp, it's dark.)",
+    "audio": "Kan du sätta koppen på bordet? Sätt på lampan, det är mörkt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "sätta/sätter/satte/satt (irregular verb)",
+    "imageHint": "Coffee mug set on wooden table in kitchen",
+    "mochiId": "FvMKrn49"
+  },
+  {
+    "word": "lämna",
+    "english": "leave; hand in/submit; leave behind; abandon",
+    "examples": "Kan du lämna nycklarna i receptionen?\n(Can you leave the keys at the reception desk?)\n\nJag måste lämna in min rapport i morgon.\n(I have to hand in my report tomorrow.)",
+    "audio": "Kan du lämna nycklarna i receptionen? Jag måste lämna in min rapport i morgon.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "lämnar/lämnade/lämnat (regular verb)",
+    "imageHint": "Keys and envelope on empty hotel reception desk",
+    "mochiId": "p0kzb4c2"
+  },
+  {
+    "word": "bygga",
+    "english": "build, construct",
+    "examples": "De ska bygga ett nytt hus.\n(They are going to build a new house.)\n\nVi bygger en app för småföretag.\n(We are building an app for small businesses.)",
+    "audio": "De ska bygga ett nytt hus. Vi bygger en app för småföretag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "bygger/byggde/byggt (verb)",
+    "mochiId": "sps8b25j"
+  },
+  {
+    "word": "tidigare",
+    "english": "earlier, previous, former",
+    "examples": "Vi träffades tidigare idag.\n(We met earlier today.)\n\nHans tidigare jobb var lärare.\n(His previous job was as a teacher.)",
+    "audio": "Vi träffades tidigare idag. Hans tidigare jobb var lärare.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/adjective; comparative of tidig",
+    "mochiId": "vZrbwT4J"
+  },
+  {
+    "word": "kalla",
+    "english": "call; summon; name",
+    "examples": "Vi kallar henne Lisa.\n(We call her Lisa.)\n\nChefen kallade mig till mötet.\n(The boss summoned me to the meeting.)",
+    "audio": "Vi kallar henne Lisa. Chefen kallade mig till mötet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "kalla, kallar, kallade, kallat (verb)",
+    "imageHint": "Meeting summons letter on desk beside calendar",
+    "mochiId": "jFi0dZQe"
+  },
+  {
+    "word": "peng",
+    "english": "money; cash; coin (rare)",
+    "examples": "Har du en peng till bussen?\n(Do you have some money for the bus?)\n\nJag har inga pengar på mig.\n(I don't have any money on me.)",
+    "audio": "Har du en peng till bussen? Jag har inga pengar på mig.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en peng, pengen, pengar (common noun)",
+    "imageHint": "Coins and banknotes scattered on wooden table",
+    "mochiId": "e1zu5aDQ"
+  },
+  {
+    "word": "väldigt",
+    "english": "very, really",
+    "examples": "Det är väldigt kallt ute.\n(It's very cold outside.)\n\nHon är väldigt snäll.\n(She is really kind.)",
+    "audio": "Det är väldigt kallt ute. Hon är väldigt snäll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb intensifier, similar to mycket",
+    "mochiId": "wJi63BjS"
+  },
+  {
+    "word": "leva",
+    "english": "to live",
+    "examples": "Vi lever bara en gång.\n(We only live once.)\n\nHan lever fortfarande.\n(He's still alive.)",
+    "audio": "Vi lever bara en gång. Han lever fortfarande.",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "HzauDNiU",
+    "notes": "lever/levde/levt"
+  },
+  {
+    "word": "ställa",
+    "english": "to put, place, set; to ask",
+    "examples": "Kan du ställa glaset på bordet?\n(Can you put the glass on the table?)\n\nFår jag ställa en fråga?\n(May I ask a question?)",
+    "audio": "Kan du ställa glaset på bordet? Får jag ställa en fråga?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ställa, ställer, ställde, ställt (verb)",
+    "imageHint": "Alarm clock set to seven on bedside table",
+    "mochiId": "Zna7trti"
+  },
+  {
+    "word": "följa",
+    "english": "to follow",
+    "examples": "Följ mig!\n(Follow me!)\n\nJag följer reglerna.\n(I follow the rules.)",
+    "audio": "Följ mig! Jag följer reglerna.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "följer/följde/följt",
+    "mochiId": "PxMVqMsf"
+  },
+  {
+    "word": "vecka",
+    "english": "week",
+    "examples": "Vi ses nästa vecka.\n(See you next week.)\n\nProjektet ska vara klart vecka 42.\n(The project is due in week 42.)",
+    "audio": "Vi ses nästa vecka. Projektet ska vara klart vecka 42.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en vecka, veckan, veckor, veckorna (common noun); Weeks start Monday; often used with numbers: 'vecka 34'.",
+    "imageHint": "Wall calendar with a highlighted Monday-to-Sunday week",
+    "mochiId": "mIn7mGBv"
+  },
+  {
+    "word": "ske",
+    "english": "happen; occur; take place",
+    "examples": "Vad kommer att ske härnäst?\n(What will happen next?)\n\nDet får inte ske igen.\n(It must not happen again.)",
+    "audio": "Vad kommer att ske härnäst? Det får inte ske igen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ske, sker, skedde, skett (irreg. verb)",
+    "imageHint": "Calendar and clock indicating an upcoming event",
+    "mochiId": "UjXlioXZ"
+  },
+  {
+    "word": "kräva",
+    "english": "demand; require",
+    "examples": "Arbetet kräver erfarenhet.\n(The job requires experience.)\n\nKunderna kräver en ursäkt.\n(The customers demand an apology.)",
+    "audio": "Arbetet kräver erfarenhet. Kunderna kräver en ursäkt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "kräva/kräver/krävde/krävt (verb)",
+    "imageHint": "Checklist of strict requirements on a desk",
+    "mochiId": "2B3YVh1i"
+  },
+  {
+    "word": "utveckling",
+    "english": "development; progress; growth",
+    "examples": "Företaget satsar på hållbar utveckling.\n(The company invests in sustainable development.)\n\nUtvecklingen går snabbt inom AI.\n(Progress is rapid in AI.)",
+    "audio": "Företaget satsar på hållbar utveckling. Utvecklingen går snabbt inom AI.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en utveckling, utvecklingen, utvecklingar, utvecklingarna (common noun)",
+    "imageHint": "City skyline, wind turbines, seedlings, rising graph",
+    "mochiId": "Lf5Ek8cW"
+  },
+  {
+    "word": "faktiskt",
+    "english": "actually; in fact; indeed",
+    "examples": "Det är faktiskt billigare att åka tåg.\n(It's actually cheaper to take the train.)\n\nJag trodde han var sjuk, men han var faktiskt på jobbet.\n(I thought he was sick, but he was actually at work.)",
+    "audio": "Det är faktiskt billigare att åka tåg. Jag trodde han var sjuk, men han var faktiskt på jobbet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection)",
+    "imageHint": "Cloudy sky over dry street contradicting rain forecast",
+    "mochiId": "M3WVvVgH"
+  },
+  {
+    "word": "ena",
+    "english": "unite; bring together",
+    "examples": "Krisen kan ena landet.\n(The crisis can unite the country.)\n\nPartierna enade sig om ett gemensamt förslag.\n(The parties agreed on a joint proposal.)",
+    "audio": "Krisen kan ena landet. Partierna enade sig om ett gemensamt förslag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ena, enar, enade, enat (verb)",
+    "imageHint": "Puzzle pieces joining into one complete shape",
+    "mochiId": "1ljBmiij"
+  },
+  {
+    "word": "svara",
+    "english": "answer; respond",
+    "examples": "Kan du svara på mejlet?\n(Can you reply to the email?)\n\nHan svarade inte på frågan.\n(He didn't answer the question.)",
+    "audio": "Kan du svara på mejlet? Han svarade inte på frågan.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "svara/svarar/svarade/svarat (regelb. verb)",
+    "imageHint": "Ringing phone on desk with open email inbox",
+    "mochiId": "kTGcSLP7"
+  },
+  {
+    "word": "ner",
+    "english": "down; downward",
+    "examples": "Gå ner för trappan.\n(Go down the stairs.)\n\nSätt dig ner.\n(Sit down.)",
+    "audio": "Gå ner för trappan. Sätt dig ner.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/partikel; oböjligt; Talspråk för 'ned'; rörelse. 'Nere' = position.",
+    "imageHint": "Staircase with arrow downward, elevator indicator descending",
+    "mochiId": "w6U3lHhm"
+  },
+  {
+    "word": "fortsätta",
+    "english": "continue, keep on",
+    "examples": "Vi fortsätter mötet efter lunch.\n(We will continue the meeting after lunch.)\n\nHon fortsatte att läsa trots ljudet.\n(She kept reading despite the noise.)",
+    "audio": "Vi fortsätter mötet efter lunch. Hon fortsatte att läsa trots ljudet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fortsätter/fortsatte/fortsatt (verb)",
+    "mochiId": "SkZ8J3Ei"
+  },
+  {
+    "word": "bruka",
+    "english": "usually do, tend to; cultivate",
+    "examples": "Jag brukar dricka kaffe på morgonen.\n(I usually drink coffee in the morning.)\n\nDe brukar jorden utanför byn.\n(They cultivate the land outside the village.)",
+    "audio": "Jag brukar dricka kaffe på morgonen. De brukar jorden utanför byn.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "brukar/brukade/brukat (verb); Often followed by an infinitive: brukar göra, brukar gå.",
+    "imageHint": "cultivated field with coffee cup at sunrise",
+    "mochiId": "YFtAGvDC"
+  },
+  {
+    "word": "mål",
+    "english": "goal; objective; court case; meal; dialect",
+    "examples": "Han gjorde två mål i matchen.\n(He scored two goals in the match.)\n\nMitt mål är att lära mig svenska.\n(My goal is to learn Swedish.)",
+    "audio": "Han gjorde två mål i matchen. Mitt mål är att lära mig svenska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett mål, målet, mål, målen (neuter noun)",
+    "imageHint": "soccer goal with ball, scales of justice, meal plate",
+    "mochiId": "UH4ca5Rr"
+  },
+  {
+    "word": "sent",
+    "english": "late",
+    "examples": "Vi kom sent till festen.\n(We arrived late to the party.)\n\nDet är sent på kvällen.\n(It's late in the evening.)",
+    "audio": "Vi kom sent till festen. Det är sent på kvällen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; opposite of tidigt",
+    "mochiId": "RREUvYO8"
+  },
+  {
+    "word": "ekonomisk",
+    "english": "economic, economical",
+    "examples": "Den ekonomiska krisen påverkar alla.\n(The economic crisis affects everyone.)\n\nDet är mer ekonomiskt att köpa i bulk.\n(It's more economical to buy in bulk.)",
+    "audio": "Den ekonomiska krisen påverkar alla. Det är mer ekonomiskt att köpa i bulk.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective; ekonomiskt (neuter/adverb)",
+    "mochiId": "JWdJBKgH"
+  },
+  {
+    "word": "kl.",
+    "english": "o'clock; at (time)",
+    "examples": "Mötet börjar kl. 9.\n(The meeting starts at 9 o'clock.)\n\nTåget går kl. 14:32.\n(The train departs at 14:32.)",
+    "audio": "Mötet börjar kl. 9. Tåget går kl. 14:32.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "oböjligt; förkortning av 'klockan'",
+    "imageHint": "Wall clock beside printed train timetable",
+    "mochiId": "uRXHTHP1"
+  },
+  {
+    "word": "igen",
+    "english": "again; back",
+    "examples": "Kan du säga det igen?\n(Can you say that again?)\n\nDet fungerar igen.\n(It works again.)",
+    "audio": "Kan du säga det igen? Det fungerar igen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection)",
+    "imageHint": "Reload icon on screen, task retrying",
+    "mochiId": "Wkg3zQof"
+  },
+  {
+    "word": "verkligen",
+    "english": "really, truly",
+    "examples": "Jag menar det verkligen.\n(I really mean it.)\n\nÄr det verkligen sant?\n(Is it really true?)",
+    "audio": "Jag menar det verkligen. Är det verkligen sant?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb for emphasis",
+    "mochiId": "Ls4ofSGS"
+  },
+  {
+    "word": "mena",
+    "english": "mean; intend",
+    "examples": "Vad menar du egentligen?\n(What do you actually mean?)\n\nJag menade inget illa.\n(I didn't mean any harm.)",
+    "audio": "Vad menar du egentligen? Jag menade inget illa.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "mena/menar/menade/menat (verb)",
+    "imageHint": "Open dictionary showing 'mena' with highlighted definition",
+    "mochiId": "KBM3xiX2"
+  },
+  {
+    "word": "fortfarande",
+    "english": "still, yet",
+    "examples": "Hon bor fortfarande i Stockholm.\n(She still lives in Stockholm.)\n\nÄr du fortfarande här?\n(Are you still here?)",
+    "audio": "Hon bor fortfarande i Stockholm. Är du fortfarande här?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb indicating continuation",
+    "mochiId": "2EqFqmnS"
+  },
+  {
+    "word": "grupp",
+    "english": "group; cluster",
+    "examples": "Vi delade klassen i fyra grupper.\n(We divided the class into four groups.)\n\nGruppen träffas varje onsdag.\n(The group meets every Wednesday.)",
+    "audio": "Vi delade klassen i fyra grupper. Gruppen träffas varje onsdag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en grupp, gruppen, grupper, grupperna",
+    "imageHint": "Several colored stones sorted into small groups on table",
+    "mochiId": "CYW9uonA"
+  },
+  {
+    "word": "beslut",
+    "english": "decision; ruling; resolution",
+    "examples": "Vi måste fatta ett beslut innan fredag.\n(We must make a decision before Friday.)\n\nDomstolens beslut överklagades.\n(The court's ruling was appealed.)",
+    "audio": "Vi måste fatta ett beslut innan fredag. Domstolens beslut överklagades.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett beslut, beslutet, beslut, besluten (neuter noun)",
+    "imageHint": "Official document stamped 'BESLUT' on wooden desk",
+    "mochiId": "5XWuEOIu"
+  },
+  {
+    "word": "även om",
+    "english": "even if, even though",
+    "examples": "Jag kommer även om det regnar.\n(I'll come even if it rains.)\n\nÄven om han är trött arbetar han.\n(Even though he's tired, he works.)",
+    "audio": "Jag kommer även om det regnar. Även om han är trött arbetar han.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "conjunction introducing concession",
+    "mochiId": "JOB5KgqJ"
+  },
+  {
+    "word": "enda",
+    "english": "only, sole",
+    "examples": "Det är det enda alternativet.\n(It's the only option.)\n\nHon är mitt enda barn.\n(She is my only child.)",
+    "audio": "Det är det enda alternativet. Hon är mitt enda barn.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective; definite form of en",
+    "mochiId": "mfmOsx8T"
+  },
+  {
+    "word": "bort",
+    "english": "away",
+    "examples": "Gå bort härifrån!\n(Go away from here!)\n\nHan är bortrest.\n(He's away traveling.)",
+    "audio": "Gå bort härifrån! Han är bortrest.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "particle indicating movement away",
+    "mochiId": "mu9J6BhO"
+  },
+  {
+    "word": "slå",
+    "english": "hit; beat; defeat; dial",
+    "examples": "Han slog bollen över staketet.\n(He hit the ball over the fence.)\n\nKan du slå på lampan?\n(Can you turn on the lamp?)",
+    "audio": "Han slog bollen över staketet. Kan du slå på lampan?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "slå/slår/slog/slagit",
+    "imageHint": "tennis ball striking fence, table lamp turning on",
+    "mochiId": "ZYlzadkB"
+  },
+  {
+    "word": "möjlig",
+    "english": "possible",
+    "examples": "Är det möjligt att komma imorgon?\n(Is it possible to come tomorrow?)\n\nAlla möjliga lösningar.\n(All possible solutions.)",
+    "audio": "Är det möjligt att komma imorgon? Alla möjliga lösningar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adjective; möjligt (neuter), möjliga (plural)",
+    "mochiId": "c3Qq9n3G"
+  },
+  {
+    "word": "många",
+    "english": "many",
+    "examples": "Det finns många människor här.\n(There are many people here.)\n\nHur många kommer?\n(How many are coming?)",
+    "audio": "Det finns många människor här. Hur många kommer?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "pronoun/determiner for quantity",
+    "mochiId": "id1Io7Li"
+  },
+  {
+    "word": "hända",
+    "english": "to happen",
+    "examples": "Vad händer?\n(What's happening?)\n\nDet hände igår.\n(It happened yesterday.)",
+    "audio": "Vad händer? Det hände igår.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "händer/hände/hänt",
+    "mochiId": "70ZvowMo"
+  },
+  {
+    "word": "ämna",
+    "english": "to intend, to be about to",
+    "examples": "Jag ämnar resa imorgon.\n(I intend to travel tomorrow.)\n\nVad ämnar du göra?\n(What do you intend to do?)",
+    "audio": "Jag ämnar resa imorgon. Vad ämnar du göra?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "verb; ämnar/ämnade/ämnat",
+    "mochiId": "aol2MEWe"
+  },
+  {
+    "word": "endast",
+    "english": "only, solely",
+    "examples": "Det gäller endast dig.\n(It applies only to you.)\n\nEndast medlemmar får komma in.\n(Only members may enter.)",
+    "audio": "Det gäller endast dig. Endast medlemmar får komma in.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; more formal than bara",
+    "mochiId": "NzQl7ZTB"
+  },
+  {
+    "word": "vidare",
+    "english": "further, onwards",
+    "examples": "Låt oss gå vidare med planen.\n(Let's proceed with the plan.)\n\nOch så vidare.\n(And so on.)",
+    "audio": "Låt oss gå vidare med planen. Och så vidare.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb indicating continuation",
+    "mochiId": "hvP6v29Y"
+  },
+  {
+    "word": "ganska",
+    "english": "quite; fairly",
+    "examples": "Det är ganska kallt idag.\n(It’s quite cold today.)\n\nFilmen var ganska bra men lite lång.\n(The movie was fairly good but a bit long.)",
+    "audio": "Det är ganska kallt idag. Filmen var ganska bra men lite lång.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; Before adjectives/adverbs; softer than väldigt/mycket.",
+    "imageHint": "thermometer showing cool temperature under partly cloudy sky",
+    "mochiId": "PfOt9t4O"
+  },
+  {
+    "word": "varenda",
+    "english": "every single, each and every",
+    "examples": "Varenda dag regnar det.\n(It rains every single day.)\n\nJag känner varenda person här.\n(I know each and every person here.)",
+    "audio": "Varenda dag regnar det. Jag känner varenda person här.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "determiner; emphatic form of varje",
+    "mochiId": "W6qpJrLe"
+  },
+  {
+    "word": "istället",
+    "english": "instead; instead of",
+    "examples": "Vi tar bussen istället.\n(We'll take the bus instead.)\n\nJag dricker te i stället för kaffe.\n(I drink tea instead of coffee.)",
+    "audio": "Vi tar bussen istället. Jag dricker te i stället för kaffe.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb",
+    "imageHint": "Bus chosen instead of car in parking lot",
+    "mochiId": "oP511uJJ"
+  },
+  {
+    "word": "först",
+    "english": "first; firstly; not until",
+    "examples": "Först städar vi, sedan går vi ut.\n(First we clean, then we go out.)\n\nTåget går först klockan nio.\n(The train doesn't leave until nine.)",
+    "audio": "Först städar vi, sedan går vi ut. Tåget går först klockan nio.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; Marks sequence; with times/dates means 'not until'.",
+    "imageHint": "Clock striking nine, train at platform, evening lights",
+    "mochiId": "PqAcdxQT"
+  },
+  {
+    "word": "arbeta",
+    "english": "work",
+    "examples": "Jag arbetar hemifrån två dagar i veckan.\n(I work from home two days a week.)\n\nHan har arbetat som kock i tio år.\n(He has worked as a chef for ten years.)",
+    "audio": "Jag arbetar hemifrån två dagar i veckan. Han har arbetat som kock i tio år.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "arbeta/arbetar/arbetade/arbetat; Informal: jobba. Common preps: arbeta med/på/för.",
+    "imageHint": "Office desk with laptop, papers, coffee mug",
+    "mochiId": "xipJ1P9d"
+  },
+  {
+    "word": "heller",
+    "english": "either, neither",
+    "examples": "Jag vill inte heller.\n(I don't want to either.)\n\nInte han heller.\n(Not him either.)",
+    "audio": "Jag vill inte heller. Inte han heller.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb in negative contexts",
+    "mochiId": "c82YH8HT"
+  },
+  {
+    "word": "riktigt",
+    "english": "really, properly, correctly",
+    "examples": "Det är riktigt bra!\n(It's really good!)\n\nGör det riktigt.\n(Do it properly.)",
+    "audio": "Det är riktigt bra! Gör det riktigt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; also means 'correct' as adjective",
+    "mochiId": "B64axQco"
+  },
+  {
+    "word": "uppgift",
+    "english": "task, assignment, information",
+    "examples": "Jag har en viktig uppgift.\n(I have an important task.)\n\nEnligt uppgift kommer han imorgon.\n(According to information, he's coming tomorrow.)",
+    "audio": "Jag har en viktig uppgift. Enligt uppgift kommer han imorgon.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en uppgift, uppgifter (plural)",
+    "mochiId": "teHEhpRg"
+  },
+  {
+    "word": "fungera",
+    "english": "function; work (operate properly)",
+    "examples": "Min dator fungerar inte idag.\n(My computer isn't working today.)\n\nFungerar den här lösningen för dig?\n(Does this solution work for you?)",
+    "audio": "Min dator fungerar inte idag. Fungerar den här lösningen för dig?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fungera/fungerar/fungerade/fungerat (verb)",
+    "imageHint": "Computer with warning icon; gears stopped, system malfunction",
+    "mochiId": "zUQ7wene"
+  },
+  {
+    "word": "köpa",
+    "english": "to buy",
+    "examples": "Jag ska köpa mjölk.\n(I'm going to buy milk.)\n\nVar köpte du det?\n(Where did you buy it?)",
+    "audio": "Jag ska köpa mjölk. Var köpte du det?",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "3GE1eJrC",
+    "notes": "köper/köpte/köpt"
+  },
+  {
+    "word": "nästan",
+    "english": "almost; nearly",
+    "examples": "Vi är nästan framme.\n(We are almost there.)\n\nDet kostar nästan hundra kronor.\n(It costs nearly one hundred kronor.)",
+    "audio": "Vi är nästan framme. Det kostar nästan hundra kronor.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection); Usually placed before verb/adj/adv; common before numbers.",
+    "imageHint": "Thermometer at 99 degrees beside boiling pot",
+    "mochiId": "4nmbTZCC"
+  },
+  {
+    "word": "bland",
+    "english": "among, amongst",
+    "examples": "Han sitter bland vännerna.\n(He sits among friends.)\n\nBland annat.\n(Among other things.)",
+    "audio": "Han sitter bland vännerna. Bland annat.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition; bland annat = among other things",
+    "mochiId": "oYx4Ek4D"
+  },
+  {
+    "word": "sitta",
+    "english": "to sit",
+    "examples": "Var sitter du?\n(Where are you sitting?)\n\nSitt ner!\n(Sit down!)",
+    "audio": "Var sitter du? Sitt ner!",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "pFK9xSu0",
+    "notes": "sitter/satt/suttit (irregular)"
+  },
+  {
+    "word": "åta sig",
+    "english": "undertake; take on; commit to",
+    "examples": "Jag åtar mig uppgiften.\n(I will take on the task.)\n\nFöretaget har åtagit sig att minska sina utsläpp.\n(The company has committed to reducing its emissions.)",
+    "audio": "Jag åtar mig uppgiften. Företaget har åtagit sig att minska sina utsläpp.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "åtar sig/åtog sig/åtagit sig (refl., irr. verb)",
+    "imageHint": "Signed contract on desk, checklist, calendar, project files",
+    "mochiId": "9q9sC2Wn"
+  },
+  {
+    "word": "bland annat",
+    "english": "among other things; including",
+    "examples": "Kursen tar upp bland annat ekonomi och marknadsföring.\n(The course covers, among other things, economics and marketing.)\n\nButiken säljer bland annat lokala ostar och bröd.\n(The shop sells, among other things, local cheeses and bread.)",
+    "audio": "Kursen tar upp bland annat ekonomi och marknadsföring. Butiken säljer bland annat lokala ostar och bröd.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fast uttryck; inga böjningsformer",
+    "imageHint": "Shelf with various items including cheeses and books",
+    "mochiId": "P1QfZ8sS"
+  },
+  {
+    "word": "till exempel",
+    "english": "for example; for instance",
+    "examples": "Många frukter, till exempel äpplen och päron, är billiga nu.\n(Many fruits, for example apples and pears, are cheap now.)\n\nVissa djur, till exempel vargar, lever i flock.\n(Some animals, for instance wolves, live in packs.)",
+    "audio": "Många frukter, till exempel äpplen och päron, är billiga nu. Vissa djur, till exempel vargar, lever i flock.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "oföränderligt uttryck (adverbial fras); Förkortas t.ex.; ofta inskjutet med kommatecken.",
+    "imageHint": "Notebook listing fruits, highlighted examples with arrows",
+    "mochiId": "Ddg6G4pC"
+  },
+  {
+    "word": "tillsammans",
+    "english": "together; jointly",
+    "examples": "Vi gjorde det tillsammans.\n(We did it together.)\n\nDe bor tillsammans i en liten lägenhet.\n(They live together in a small apartment.)",
+    "audio": "Vi gjorde det tillsammans. De bor tillsammans i en liten lägenhet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection)",
+    "imageHint": "puzzle pieces connected together on a wooden table",
+    "mochiId": "026fjyYt"
+  },
+  {
+    "word": "intressant",
+    "english": "interesting",
+    "examples": "Det är en intressant bok.\n(It is an interesting book.)\n\nFöreläsningen var mycket intressant.\n(The lecture was very interesting.)",
+    "audio": "Det är en intressant bok. Föreläsningen var mycket intressant.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "intressant/intressant/intressanta (adjektiv); Common for topics, ideas, books, films, and experiences.",
+    "imageHint": "open book beside magnifying glass on desk",
+    "mochiId": "LKIJYCR9"
+  },
+  {
+    "word": "val",
+    "english": "choice; election",
+    "examples": "Det är ditt val.\n(It's your choice.)\n\nAllmänna val hålls vart fjärde år.\n(General elections are held every four years.)",
+    "audio": "Det är ditt val. Allmänna val hålls vart fjärde år.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett val, valet, val, valen (neuter noun)",
+    "imageHint": "ballot box with ballots and Swedish flag",
+    "mochiId": "1RNyF0su"
+  },
+  {
+    "word": "egentligen",
+    "english": "actually; really; in fact",
+    "examples": "Vad vill du egentligen?\n(What do you actually want?)\n\nDet är egentligen inte mitt problem.\n(It’s actually not my problem.)",
+    "audio": "Vad vill du egentligen? Det är egentligen inte mitt problem.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (oböjligt)",
+    "imageHint": "Notebook with question mark beside contrasting truth statements",
+    "mochiId": "om6cOkvg"
+  },
+  {
+    "word": "inför",
+    "english": "before; ahead of; in the face of",
+    "examples": "Han är nervös inför tentan.\n(He is nervous before the exam.)\n\nHon talade inför en stor publik.\n(She spoke before a large audience.)",
+    "audio": "Han är nervös inför tentan. Hon talade inför en stor publik.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition",
+    "imageHint": "Empty stadium before match, banners and floodlights",
+    "mochiId": "XTG8BmSs"
+  },
+  {
+    "word": "berätta",
+    "english": "tell; narrate; relate",
+    "examples": "Kan du berätta mer om resan?\n(Can you tell me more about the trip?)\n\nHon berättade för chefen att hon var sjuk.\n(She told the boss that she was sick.)",
+    "audio": "Kan du berätta mer om resan? Hon berättade för chefen att hon var sjuk.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "berättar/berättade/berättat (verb, group 1); Often with för + person; om/att + topic/that.",
+    "imageHint": "Open book and notebook on wooden table",
+    "mochiId": "CHvTlgA5"
+  },
+  {
+    "word": "vanlig",
+    "english": "common; usual; ordinary",
+    "examples": "Det är en vanlig fråga.\n(That's a common question.)\n\nJag tar en kopp vanligt kaffe.\n(I'll have a cup of regular coffee.)",
+    "audio": "Det är en vanlig fråga. Jag tar en kopp vanligt kaffe.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "vanlig/vanligt/vanliga; vanligare; vanligast (adjective)",
+    "imageHint": "Supermarket shelf with regular basic products",
+    "mochiId": "rdkUShTb"
+  },
+  {
+    "word": "rätta",
+    "english": "correct; mark; fix; rectify; adjust",
+    "examples": "Läraren rättar proven efter lunch.\n(The teacher corrects the exams after lunch.)\n\nKan du rätta till stavfelet?\n(Can you fix the spelling mistake?)",
+    "audio": "Läraren rättar proven efter lunch. Kan du rätta till stavfelet?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "rätta, rättar, rättade, rättat (verb); rätta sig efter = comply; rätta till = fix/adjust",
+    "imageHint": "Stack of marked exams with red pen on desk",
+    "mochiId": "cWYSaUHU"
+  },
+  {
+    "word": "flest",
+    "english": "most; the greatest number of",
+    "examples": "Vilket lag gjorde flest mål?\n(Which team scored the most goals?)\n\nHon har flest böcker i klassen.\n(She has the most books in the class.)",
+    "audio": "Vilket lag gjorde flest mål? Hon har flest böcker i klassen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "många/fler/flest (kvantifierare)",
+    "imageHint": "Scoreboard with one team having most goals",
+    "mochiId": "yHyQ9dve"
+  },
+  {
+    "word": "tillbaka",
+    "english": "back; back again",
+    "examples": "Jag är tillbaka om fem minuter.\n(I'll be back in five minutes.)\n\nHon lämnade tillbaka boken till biblioteket.\n(She returned the book to the library.)",
+    "audio": "Jag är tillbaka om fem minuter. Hon lämnade tillbaka boken till biblioteket.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection); Common with verbs: komma/lämna/ge/ta/få + tillbaka.",
+    "imageHint": "Footprints in snow leading back to a cabin",
+    "mochiId": "4yltEthh"
+  },
+  {
+    "word": "ibland",
+    "english": "sometimes; occasionally",
+    "examples": "Ibland regnar det på sommaren.\n(Sometimes it rains in the summer.)\n\nJag äter ibland frukost på café.\n(I sometimes eat breakfast at a café.)",
+    "audio": "Ibland regnar det på sommaren. Jag äter ibland frukost på café.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable)",
+    "imageHint": "Calendar showing alternating sunny and rainy day icons",
+    "mochiId": "xcLbpD7p"
+  },
+  {
+    "word": "medan",
+    "english": "while; whereas",
+    "examples": "Vi åt middag medan det regnade.\n(We ate dinner while it rained.)\n\nMedan jag väntar läser jag nyheterna.\n(While I wait, I read the news.)",
+    "audio": "Vi åt middag medan det regnade. Medan jag väntar läser jag nyheterna.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "— (subjunktion)",
+    "imageHint": "Dinner table indoors, rain outside window, evening",
+    "mochiId": "Jd7vFmp5"
+  },
+  {
+    "word": "tanke",
+    "english": "thought; idea; intention",
+    "examples": "Jag kan inte släppa den här tanken.\n(I can't let go of this thought.)\n\nMed tanke på kostnaden valde vi ett billigare alternativ.\n(Considering the cost, we chose a cheaper option.)",
+    "audio": "Jag kan inte släppa den här tanken. Med tanke på kostnaden valde vi ett billigare alternativ.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en tanke, tanken, tankar, tankarna (common noun)",
+    "imageHint": "Open notebook with scribbled ideas and light bulb",
+    "mochiId": "GYOZnChO"
+  },
+  {
+    "word": "akt",
+    "english": "act; file/dossier; case records",
+    "examples": "Pjäsen har tre akter, med paus efter den andra akten.\n(The play has three acts, with a break after the second act.)\n\nKan du hämta patientakten från arkivet?\n(Can you fetch the patient file from the archive?)",
+    "audio": "Pjäsen har tre akter, med paus efter den andra akten. Kan du hämta patientakten från arkivet?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en akt, akten, akter, akterna (common noun); Theater: part of a play. Admin/medical: case file.",
+    "imageHint": "Theater curtain reading Akt I; labeled archive file",
+    "mochiId": "FZhZ6eyO"
+  },
+  {
+    "word": "månad",
+    "english": "month",
+    "examples": "Hyran betalas varje månad.\n(The rent is paid every month.)\n\nVi ses en gång i månaden.\n(We meet once a month.)",
+    "audio": "Hyran betalas varje månad. Vi ses en gång i månaden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en månad, månaden, månader, månaderna (common noun)",
+    "imageHint": "Wall calendar showing twelve months and date boxes",
+    "mochiId": "fT8PmoUt"
+  },
+  {
+    "word": "sista",
+    "english": "last; final",
+    "examples": "Det här är sista chansen.\n(This is the last chance.)\n\nHon tog den sista bussen hem.\n(She took the last bus home.)",
+    "audio": "Det här är sista chansen. Hon tog den sista bussen hem.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "sista (invariable adjective); adverb: sist",
+    "imageHint": "Last bus at empty stop in twilight",
+    "mochiId": "mI99D5H0"
+  },
+  {
+    "word": "ätt",
+    "english": "lineage; clan; dynasty",
+    "examples": "Han tillhör en gammal adlig ätt.\n(He belongs to an old noble lineage.)\n\nÄtten dog ut på 1700-talet.\n(The lineage died out in the 18th century.)",
+    "audio": "Han tillhör en gammal adlig ätt. Ätten dog ut på 1700-talet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en ätt, ätten, ätter (common noun); Formal/archaic; mainly about nobility, genealogy, history.",
+    "imageHint": "Heraldic coat of arms on aged parchment scroll",
+    "mochiId": "rW5ibs6P"
+  },
+  {
+    "word": "sluta",
+    "english": "stop; quit; end; finish; close",
+    "examples": "Kan du sluta prata nu?\n(Can you stop talking now?)\n\nMötet slutar klockan tre.\n(The meeting ends at three.)",
+    "audio": "Kan du sluta prata nu? Mötet slutar klockan tre.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "sluta/slutar/slutade/slutat (verb)",
+    "imageHint": "Wall clock at three in empty meeting room",
+    "mochiId": "dTrWBAWs"
+  },
+  {
+    "word": "verksamhet",
+    "english": "operations, activities, business",
+    "examples": "Företaget har flyttat sin verksamhet till Malmö.\n(The company has moved its operations to Malmö.)\n\nMuseets verksamhet finansieras delvis av bidrag.\n(The museum’s activities are partly funded by grants.)",
+    "audio": "Företaget har flyttat sin verksamhet till Malmö. Museets verksamhet finansieras delvis av bidrag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en verksamhet, verksamheten, verksamheter, verksamheterna (common noun)",
+    "imageHint": "Office building, factory warehouse, delivery trucks, company signage.",
+    "mochiId": "xEvwY2b0"
+  },
+  {
+    "word": "rätt",
+    "english": "right; correct; quite; dish; right (law); court",
+    "examples": "Du har rätt.\n(You are right.)\n\nVi beställde en vegetarisk rätt.\n(We ordered a vegetarian dish.)",
+    "audio": "Du har rätt. Vi beställde en vegetarisk rätt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adj: rätt/rätt/rätta; adv: rätt; subst: en rätt, rätten, rätter",
+    "imageHint": "restaurant table with plated vegetarian dish and menu",
+    "mochiId": "QUKOWOsX"
+  },
+  {
+    "word": "samtidigt",
+    "english": "at the same time; simultaneously; meanwhile; yet",
+    "examples": "Vi kan inte göra två saker samtidigt.\n(We can't do two things at the same time.)\n\nDet är dyrt, men samtidigt nödvändigt.\n(It's expensive, yet necessary.)",
+    "audio": "Vi kan inte göra två saker samtidigt. Det är dyrt, men samtidigt nödvändigt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection); Common in 'samtidigt som' = while; 'men samtidigt' = yet.",
+    "imageHint": "Two clocks same time, parallel tasks on desk",
+    "mochiId": "F92Y1Edv"
+  },
+  {
+    "word": "emot",
+    "english": "against; opposed to; compared with",
+    "examples": "Jag är emot förslaget.\n(I am against the proposal.)\n\nHon är inte emot att ändra planerna.\n(She isn't opposed to changing the plans.)",
+    "audio": "Jag är emot förslaget. Hon är inte emot att ändra planerna.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition/adverb (no inflection)",
+    "imageHint": "Paper with crossed-out proposal and bold NEJ stamp",
+    "mochiId": "PDbqGedx"
+  },
+  {
+    "word": "stöd",
+    "english": "support; aid; brace",
+    "examples": "Tack för ditt stöd under projektet.\n(Thanks for your support during the project.)\n\nHyllan behöver ett extra stöd i mitten.\n(The shelf needs an extra support in the middle.)",
+    "audio": "Tack för ditt stöd under projektet. Hyllan behöver ett extra stöd i mitten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett stöd, stödet, stöd, stöden (neuter noun); Används både abstrakt och konkret; t.ex. ekonomiskt stöd.",
+    "imageHint": "Wooden shelf with metal braces supporting board",
+    "mochiId": "0ubO1aAA"
+  },
+  {
+    "word": "familj",
+    "english": "family; household",
+    "examples": "Min familj bor i Göteborg.\n(My family lives in Gothenburg.)\n\nFamiljen samlas varje söndag för middag.\n(The family gathers every Sunday for dinner.)",
+    "audio": "Min familj bor i Göteborg. Familjen samlas varje söndag för middag.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en familj, familjen, familjer, familjerna (common noun)",
+    "imageHint": "Cozy living room with family photos and toys",
+    "mochiId": "BIyrUIPu"
+  },
+  {
+    "word": "vem",
+    "english": "who",
+    "examples": "Vem är det?\n(Who is it?)\n\nVem kommer?\n(Who's coming?)",
+    "audio": "Vem är det? Vem kommer?",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "JXu60Eqg",
+    "notes": "Who/whom - same form"
+  },
+  {
+    "word": "åka",
+    "english": "go, travel, ride",
+    "examples": "Jag åker buss till jobbet varje dag.\n(I take the bus to work every day.)\n\nVi ska åka till Göteborg i helgen.\n(We are going to Gothenburg this weekend.)",
+    "audio": "Jag åker buss till jobbet varje dag. Vi ska åka till Göteborg i helgen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "åka/åker/åkte/åkt (verb); Use for travel by vehicle; gå means go by walking.",
+    "imageHint": "train moving through snowy Swedish countryside",
+    "mochiId": "m58rwXLy"
+  },
+  {
+    "word": "betala",
+    "english": "to pay",
+    "examples": "Kan jag betala med kort?\n(Can I pay with card?)\n\nVem betalar?\n(Who's paying?)",
+    "audio": "Kan jag betala med kort? Vem betalar?",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "VoaE2xRc",
+    "notes": "betalar/betalade/betalat"
+  },
+  {
+    "word": "utveckla",
+    "english": "to develop",
+    "examples": "Vi utvecklar nya produkter.\n(We develop new products.)\n\nBarnet utvecklas snabbt.\n(The child develops quickly.)",
+    "audio": "Vi utvecklar nya produkter. Barnet utvecklas snabbt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "utvecklar/utvecklade/utvecklat",
+    "mochiId": "4DIutvK3"
+  },
+  {
+    "word": "föra",
+    "english": "to lead; conduct; carry; transport; transfer",
+    "examples": "Hon förde protokoll under mötet.\n(She took the minutes during the meeting.)\n\nDe förde över pengar till kontot.\n(They transferred money to the account.)",
+    "audio": "Hon förde protokoll under mötet. De förde över pengar till kontot.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "föra/för/förde/fört (verb, grupp 2a)",
+    "imageHint": "Wind pushing a small boat toward the shore",
+    "mochiId": "tv6Nem4V"
+  },
+  {
+    "word": "hjälpa",
+    "english": "to help",
+    "examples": "Kan du hjälpa mig?\n(Can you help me?)\n\nTack för hjälpen!\n(Thanks for the help!)",
+    "audio": "Kan du hjälpa mig? Tack för hjälpen!",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "3GZqFJqg",
+    "notes": "hjälper/hjälpte/hjälpt"
+  },
+  {
+    "word": "nästa",
+    "english": "next; following",
+    "examples": "Vi ses nästa vecka.\n(See you next week.)\n\nNär går nästa tåg?\n(When is the next train?)",
+    "audio": "Vi ses nästa vecka. När går nästa tåg?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "nästa (invariable adjective/determiner)",
+    "imageHint": "Train schedule board highlighting the next departure",
+    "mochiId": "DPd9Wt5f"
+  },
+  {
+    "word": "nära",
+    "english": "near; close; nearly/almost",
+    "examples": "Huset ligger nära sjön.\n(The house is near the lake.)\n\nVi har en nära relation.\n(We have a close relationship.)",
+    "audio": "Huset ligger nära sjön. Vi har en nära relation.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "nära/närmare/närmast (adj/adv)",
+    "imageHint": "House close to lake shore, forest, short distance",
+    "mochiId": "cl1y0rA8"
+  },
+  {
+    "word": "exempel",
+    "english": "example; instance",
+    "examples": "Kan du ge ett exempel?\n(Can you give an example?)\n\nJag gillar frukt, till exempel äpplen och päron.\n(I like fruit, for example apples and pears.)",
+    "audio": "Kan du ge ett exempel? Jag gillar frukt, till exempel äpplen och päron.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett exempel, exemplet, exempel, exemplen (neuter noun); Plural = singular; common in 'till exempel (t.ex.)'.",
+    "imageHint": "Open textbook page with example box and notes",
+    "mochiId": "tNtSvoLL"
+  },
+  {
+    "word": "särskilt",
+    "english": "especially; particularly",
+    "examples": "Jag tycker särskilt om kaffe på morgonen.\n(I especially like coffee in the morning.)\n\nDet är inte särskilt svårt.\n(It’s not particularly difficult.)",
+    "audio": "Jag tycker särskilt om kaffe på morgonen. Det är inte särskilt svårt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection); Often before adj/verbs; with 'inte' = not particularly",
+    "imageHint": "Steaming coffee cup on morning table, highlighted mug",
+    "mochiId": "ldQ4NIqI"
+  },
+  {
+    "word": "debatt",
+    "english": "debate; public discussion",
+    "examples": "Det pågår en livlig debatt om klimatet.\n(There is a lively debate about the climate.)\n\nPartiledarna möttes i en tv-sänd debatt.\n(The party leaders met in a televised debate.)",
+    "audio": "Det pågår en livlig debatt om klimatet. Partiledarna möttes i en tv-sänd debatt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en debatt, debatten, debatter, debatterna (common noun)",
+    "imageHint": "Empty debate stage with podiums, microphones, studio lights",
+    "mochiId": "DOLkjju7"
+  },
+  {
+    "word": "när det gäller",
+    "english": "when it comes to; regarding; as for",
+    "examples": "När det gäller budgeten måste vi spara.\n(When it comes to the budget, we have to save.)\n\nJag är försiktig när det gäller investeringar.\n(I'm cautious when it comes to investments.)",
+    "audio": "När det gäller budgeten måste vi spara. Jag är försiktig när det gäller investeringar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fast fras; mönster: 'när det gäller + [ämne]'",
+    "imageHint": "Open notebook with topic headings and bullet points",
+    "mochiId": "bIABfXKv"
+  },
+  {
+    "word": "på grund av",
+    "english": "because of; due to",
+    "examples": "Flyget blev inställt på grund av snöstormen.\n(The flight was canceled because of the snowstorm.)\n\nVi kom sent på grund av trafiken.\n(We arrived late due to the traffic.)",
+    "audio": "Flyget blev inställt på grund av snöstormen. Vi kom sent på grund av trafiken.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition (multiword)",
+    "imageHint": "Airport departures board showing cancellations during snowstorm",
+    "mochiId": "KO6m7Ni2"
+  },
+  {
+    "word": "europeisk",
+    "english": "European",
+    "examples": "Den europeiska marknaden växer snabbt.\n(The European market is growing fast.)\n\nVi valde ett europeiskt vin till middagen.\n(We chose a European wine for dinner.)",
+    "audio": "Den europeiska marknaden växer snabbt. Vi valde ett europeiskt vin till middagen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "europeisk/europeiskt/europeiska; mer/mest europeisk (adjective)",
+    "imageHint": "Map of Europe, EU flag, blue and gold stars",
+    "mochiId": "nWuDLJQA"
+  },
+  {
+    "word": "orm",
+    "english": "snake, serpent",
+    "examples": "Jag såg en orm i trädgården.\n(I saw a snake in the garden.)\n\nHuggormen är Sveriges enda giftiga orm.\n(The adder is Sweden's only venomous snake.)",
+    "audio": "Jag såg en orm i trädgården. Huggormen är Sveriges enda giftiga orm.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en orm, ormen, ormar, ormarna (common noun)",
+    "imageHint": "Coiled snake on mossy forest floor in Sweden",
+    "mochiId": "iaozHshH"
+  },
+  {
+    "word": "råd",
+    "english": "advice; council; means (money)",
+    "examples": "Kan du ge mig ett råd?\n(Can you give me some advice?)\n\nJag har inte råd med en ny dator.\n(I can't afford a new computer.)",
+    "audio": "Kan du ge mig ett råd? Jag har inte råd med en ny dator.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett råd, rådet, råd, råden (neuter noun); Common in 'ha råd (med)' = afford; also in names: X-rådet.",
+    "imageHint": "coins, calculator, budget notes, town hall building",
+    "mochiId": "nkHY9g3E"
+  },
+  {
+    "word": "makt",
+    "english": "power; authority",
+    "examples": "Facket fick mer makt i förhandlingarna.\n(The union gained more power in the negotiations.)\n\nRegeringen sitter vid makten.\n(The government is in power.)",
+    "audio": "Facket fick mer makt i förhandlingarna. Regeringen sitter vid makten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en makt, makten, makter, makterna; Common in politics; idioms: vid makten, ta makten.",
+    "imageHint": "crown on throne beside scales and courthouse",
+    "mochiId": "lVqfABDE"
+  },
+  {
+    "word": "vinna",
+    "english": "win; gain",
+    "examples": "Hon vann tävlingen.\n(She won the competition.)\n\nVi hoppas vinna matchen i kväll.\n(We hope to win the match tonight.)",
+    "audio": "Hon vann tävlingen. Vi hoppas vinna matchen i kväll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "vinna/vinner/vann/vunnit (irregular verb)",
+    "mochiId": "aMfZxQHk"
+  },
+  {
+    "word": "kvar",
+    "english": "left; remaining",
+    "examples": "Hur mycket tid har vi kvar?\n(How much time do we have left?)\n\nDet finns bara två biljetter kvar.\n(There are only two tickets left.)",
+    "audio": "Hur mycket tid har vi kvar? Det finns bara två biljetter kvar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable)",
+    "imageHint": "Two tickets left on nearly empty counter",
+    "mochiId": "OBQK6ISe"
+  },
+  {
+    "word": "vänta",
+    "english": "to wait",
+    "examples": "Vänta lite!\n(Wait a bit!)\n\nJag väntar på dig.\n(I'm waiting for you.)",
+    "audio": "Vänta lite! Jag väntar på dig.",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "YWpqBP6F",
+    "notes": "väntar/väntade/väntat"
+  },
+  {
+    "word": "tidig",
+    "english": "early; premature",
+    "examples": "Vi har ett tidigt möte imorgon.\n(We have an early meeting tomorrow.)\n\nHon kom tidigare än vanligt.\n(She arrived earlier than usual.)",
+    "audio": "Vi har ett tidigt möte imorgon. Hon kom tidigare än vanligt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "tidig/tidigt/tidiga; tidigare; tidigast (adjective); Often about time or phase; adverb form: tidigt.",
+    "imageHint": "Sunrise over empty train platform, early departure sign",
+    "mochiId": "LMrrW1pX"
+  },
+  {
+    "word": "åtgärd",
+    "english": "measure; action; step",
+    "examples": "Företaget vidtog omedelbara åtgärder efter dataintrånget.\n(The company took immediate measures after the data breach.)\n\nKommunen planerar nya åtgärder för att förbättra trafiksäkerheten.\n(The municipality plans new measures to improve traffic safety.)",
+    "audio": "Företaget vidtog omedelbara åtgärder efter dataintrånget. Kommunen planerar nya åtgärder för att förbättra trafiksäkerheten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en åtgärd, åtgärden, åtgärder, åtgärderna (common noun)",
+    "imageHint": "Official notice listing safety measures on factory wall",
+    "mochiId": "TIJsU2ef"
+  },
+  {
+    "word": "krav",
+    "english": "requirement; demand",
+    "examples": "Arbetsgivaren ställer höga krav på erfarenhet.\n(The employer places high demands on experience.)\n\nDet är ett grundläggande krav att du talar svenska.\n(It is a basic requirement that you speak Swedish.)",
+    "audio": "Arbetsgivaren ställer höga krav på erfarenhet. Det är ett grundläggande krav att du talar svenska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett krav, kravet, krav, kraven; Vanligt i fraser: ställa krav, uppfylla krav.",
+    "imageHint": "Checklist, contract, and approved stamp on office desk",
+    "mochiId": "keqEWGhU"
+  },
+  {
+    "word": "skillnad",
+    "english": "difference; distinction",
+    "examples": "Vad är skillnaden mellan kaffe och te?\n(What is the difference between coffee and tea?)\n\nDet gör ingen skillnad.\n(It makes no difference.)",
+    "audio": "Vad är skillnaden mellan kaffe och te? Det gör ingen skillnad.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en skillnad, skillnaden, skillnader, skillnaderna (common noun)",
+    "imageHint": "two different apples side by side on table",
+    "mochiId": "RCklg4FB"
+  },
+  {
+    "word": "internationell",
+    "english": "international",
+    "examples": "Företaget har en internationell strategi.\n(The company has an international strategy.)\n\nUniversitetet erbjuder ett internationellt program.\n(The university offers an international program.)",
+    "audio": "Företaget har en internationell strategi. Universitetet erbjuder ett internationellt program.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "internationell/internationellt/internationella; mer/mest (adjective)",
+    "imageHint": "World map with connected continents, cargo ships, flags",
+    "mochiId": "NxUFC590"
+  },
+  {
+    "word": "nationell",
+    "english": "national; nationwide",
+    "examples": "Beslutet får nationell betydelse.\n(The decision has national significance.)\n\nDe nationella proven skrivs i hela landet.\n(The national tests are taken across the country.)",
+    "audio": "Beslutet får nationell betydelse. De nationella proven skrivs i hela landet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "nationell/nationellt/nationella; mer/mest; Contrasts with lokal/regional or internationell.",
+    "imageHint": "Map of Sweden with national flag colors",
+    "mochiId": "za4nuLK5"
+  },
+  {
+    "word": "jobba",
+    "english": "work; do a job",
+    "examples": "Jag jobbar på ett café i stan.\n(I work at a café in town.)\n\nVi jobbar över ikväll för att bli klara.\n(We’re working overtime tonight to finish.)",
+    "audio": "Jag jobbar på ett café i stan. Vi jobbar över ikväll för att bli klara.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "jobbar/jobbade/jobbat (verb, group 1)",
+    "imageHint": "office desk with laptop, paperwork, clock, evening light",
+    "mochiId": "lsQpmGI2"
+  },
+  {
+    "word": "klara",
+    "english": "manage; handle; cope; pass (an exam)",
+    "examples": "Jag klarade provet.\n(I passed the test.)\n\nKan du klara det här själv?\n(Can you handle this yourself?)",
+    "audio": "Jag klarade provet. Kan du klara det här själv?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "klara/klarar/klarade/klarat (verb)",
+    "imageHint": "Completed exam marked Godkänt beside ticked task list",
+    "mochiId": "g0tgs8nn"
+  },
+  {
+    "word": "typ",
+    "english": "type, kind; like, about",
+    "examples": "Vilken typ av musik gillar du?\n(What kind of music do you like?)\n\nBussen kommer typ om fem minuter.\n(The bus comes in about five minutes.)",
+    "audio": "Vilken typ av musik gillar du? Bussen kommer typ om fem minuter.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en typ, typen, typer; adv. oböjligt",
+    "imageHint": "different labeled boxes sorted by category",
+    "mochiId": "Iz2a5Gng"
+  },
+  {
+    "word": "kring",
+    "english": "around; about",
+    "examples": "Vi satt kring bordet och pratade.\n(We sat around the table and talked.)\n\nDet finns många frågor kring projektet.\n(There are many questions about the project.)",
+    "audio": "Vi satt kring bordet och pratade. Det finns många frågor kring projektet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "no inflection (preposition/adverb)",
+    "imageHint": "chairs placed around a round table in room",
+    "mochiId": "zlm7torb"
+  },
+  {
+    "word": "båda",
+    "english": "both",
+    "examples": "Båda barnen somnade tidigt.\n(Both children fell asleep early.)\n\nVi har båda jobb i centrum.\n(We both have jobs in the city center.)",
+    "audio": "Båda barnen somnade tidigt. Vi har båda jobb i centrum.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "båda (plural-only determiner/pronoun); gen. bådas",
+    "imageHint": "two identical red apples on white table",
+    "mochiId": "hIqFvhOH"
+  },
+  {
+    "word": "cirka",
+    "english": "approximately; about; around",
+    "examples": "Det tar cirka tio minuter.\n(It takes about ten minutes.)\n\nBiljetten kostar cirka 200 kronor.\n(The ticket costs about 200 kronor.)",
+    "audio": "Det tar cirka tio minuter. Biljetten kostar cirka 200 kronor.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/preposition (no inflection)",
+    "imageHint": "Clock, ruler, and price tags with approximate values",
+    "mochiId": "vDPxIPzN"
+  },
+  {
+    "word": "tur",
+    "english": "luck; turn; trip/outing",
+    "examples": "Jag hade tur med vädret.\n(I was lucky with the weather.)\n\nDet är din tur att diska.\n(It's your turn to do the dishes.)",
+    "audio": "Jag hade tur med vädret. Det är din tur att diska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en tur, turen, turer (common noun); As 'luck' often with 'ha'; as trip use 'en tur'.",
+    "imageHint": "forest path for a short outing, good weather",
+    "mochiId": "W6Rxz7fj"
+  },
+  {
+    "word": "varandra",
+    "english": "each other; one another",
+    "examples": "De tittade på varandra och log.\n(They looked at each other and smiled.)\n\nVi hjälper varandra när det behövs.\n(We help each other when needed.)",
+    "audio": "De tittade på varandra och log. Vi hjälper varandra när det behövs.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "varandra/varandras (reciprocal pronoun)",
+    "imageHint": "Two adjacent houses facing each other across street",
+    "mochiId": "nBIQNpC1"
+  },
+  {
+    "word": "mun",
+    "english": "mouth",
+    "examples": "Tandläkaren bad mig öppna munnen.\n(The dentist asked me to open my mouth.)\n\nPrata inte med mat i munnen.\n(Don't talk with food in your mouth.)",
+    "audio": "Tandläkaren bad mig öppna munnen. Prata inte med mat i munnen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en mun, munnen, munnar, munnarna (common noun); Often definite with body parts: i munnen; idiom: hålla mun",
+    "imageHint": "dental mouth model showing teeth, tongue, open",
+    "mochiId": "OH6WPZvW"
+  },
+  {
+    "word": "ansvar",
+    "english": "responsibility; accountability; liability",
+    "examples": "Du måste ta ansvar för dina handlingar.\n(You must take responsibility for your actions.)\n\nHon har det övergripande ansvaret för projektet.\n(She has the overall responsibility for the project.)",
+    "audio": "Du måste ta ansvar för dina handlingar. Hon har det övergripande ansvaret för projektet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett ansvar, ansvaret (no plural); Common with ta/bära/ha ansvar; legal: ställas till ansvar.",
+    "imageHint": "Desk with checklist, calendar, contract, scales of justice",
+    "mochiId": "fa20YLsi"
+  },
+  {
+    "word": "roll",
+    "english": "role; part; function",
+    "examples": "Han fick en roll i filmen.\n(He got a role in the movie.)\n\nVilken roll har du i projektet?\n(What role do you have in the project?)",
+    "audio": "Han fick en roll i filmen. Vilken roll har du i projektet?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en roll, rollen, roller, rollerna (common noun)",
+    "imageHint": "Theater stage, script on table, spotlight, empty chair",
+    "mochiId": "fOpDhwJT"
+  },
+  {
+    "word": "regel",
+    "english": "rule; bolt, latch",
+    "examples": "Det finns en regel som förbjuder mobiltelefoner under lektionen.\n(There is a rule that bans phones during class.)\n\nSkjut för regeln så att dörren hålls stängd.\n(Slide the bolt so the door stays closed.)",
+    "audio": "Det finns en regel som förbjuder mobiltelefoner under lektionen. Skjut för regeln så att dörren hålls stängd.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en regel, regeln, regler, reglerna (common noun); Means both 'rule' and 'door bolt'; 'som regel' = usually.",
+    "imageHint": "Closed door with metal bolt and posted safety rules",
+    "mochiId": "nSwInX83"
+  },
+  {
+    "word": "prata",
+    "english": "talk; speak; chat",
+    "examples": "Vi kan prata senare.\n(We can talk later.)\n\nHon pratade med chefen om lönen.\n(She talked with the boss about the salary.)",
+    "audio": "Vi kan prata senare. Hon pratade med chefen om lönen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "prata/pratar/pratade/pratat (verb)",
+    "imageHint": "Two steaming coffee cups with speech bubbles above",
+    "mochiId": "J00K8OhK"
+  },
+  {
+    "word": "organisation",
+    "english": "organization; association",
+    "examples": "Hon arbetar för en ideell organisation.\n(She works for a non-profit organization.)\n\nFöretaget saknar tydlig organisation.\n(The company lacks a clear organization.)",
+    "audio": "Hon arbetar för en ideell organisation. Företaget saknar tydlig organisation.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en organisation, organisationen, organisationer (common noun); Means both an entity and its internal structure.",
+    "imageHint": "Office with organizational chart on whiteboard, binders, world map",
+    "mochiId": "nm81ztFK"
+  },
+  {
+    "word": "medlem",
+    "english": "member",
+    "examples": "Hon blev medlem i klubben förra året.\n(She became a member of the club last year.)\n\nEndast medlemmar får rösta på årsmötet.\n(Only members may vote at the annual meeting.)",
+    "audio": "Hon blev medlem i klubben förra året. Endast medlemmar får rösta på årsmötet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en medlem, medlemmen, medlemmar, medlemmarna (common noun)",
+    "imageHint": "Membership cards on table, clubhouse entrance sign",
+    "mochiId": "BDcbB42C"
+  },
+  {
+    "word": "anmäla",
+    "english": "report; notify; register/sign up",
+    "examples": "Han anmälde stölden till polisen.\n(He reported the theft to the police.)\n\nJag ska anmäla mig till kursen.\n(I'm going to sign up for the course.)",
+    "audio": "Han anmälde stölden till polisen. Jag ska anmäla mig till kursen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "anmäler/anmälde/anmält; anmäl! (verb)",
+    "imageHint": "police report and registration forms on office desk",
+    "mochiId": "wZobtN3C"
+  },
+  {
+    "word": "stämma",
+    "english": "be right; match; tune; sue; arrange (meeting)",
+    "examples": "Det stämmer.\n(That's correct.)\n\nHan stämde gitarren innan inspelningen.\n(He tuned the guitar before the recording.)",
+    "audio": "Det stämmer. Han stämde gitarren innan inspelningen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "stämma/stämmer/stämde/stämt (verb)",
+    "imageHint": "Acoustic guitar on desk with tuner and notebook",
+    "mochiId": "tsUd7Rb2"
+  },
+  {
+    "word": "rättighet",
+    "english": "right; entitlement",
+    "examples": "Yttrandefrihet är en grundläggande rättighet.\n(Freedom of expression is a fundamental right.)\n\nFöretaget skyddar sina immateriella rättigheter.\n(The company protects its intellectual property rights.)",
+    "audio": "Yttrandefrihet är en grundläggande rättighet. Företaget skyddar sina immateriella rättigheter.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en rättighet, rättigheten, rättigheter, rättigheterna (noun)",
+    "imageHint": "scales of justice beside law books and gavel",
+    "mochiId": "lHnQg0xq"
+  },
+  {
+    "word": "bakom",
+    "english": "behind; at the back of",
+    "examples": "Nycklarna ligger bakom tv:n.\n(The keys are behind the TV.)\n\nStäng dörren bakom dig.\n(Close the door behind you.)",
+    "audio": "Nycklarna ligger bakom tv:n. Stäng dörren bakom dig.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition/adverb (no inflection); Spatial, not temporal; use 'efter' for 'after'.",
+    "imageHint": "Red bicycle behind a blue wooden door",
+    "mochiId": "EYZOvwOy"
+  },
+  {
+    "word": "efter att",
+    "english": "after; after (doing)",
+    "examples": "Efter att ha ätit gick vi hem.\n(After eating, we went home.)\n\nEfter att jag hade ringt dem kom svaret snabbt.\n(After I had called them, the reply came quickly.)",
+    "audio": "Efter att ha ätit gick vi hem. Efter att jag hade ringt dem kom svaret snabbt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "subjunktionfras; + ha/hade + supinum eller S + har/hade + supinum",
+    "imageHint": "Empty plates on table, clock shows later hour",
+    "mochiId": "cWPtczYE"
+  },
+  {
+    "word": "därmed",
+    "english": "thereby; thus; with that",
+    "examples": "Hon sade upp sig och därmed förlorade hon sin inkomst.\n(She quit, and thereby lost her income.)\n\nPriset höjs och därmed också kostnaderna för resor.\n(The price is rising, and thus the costs of travel too.)",
+    "audio": "Hon sade upp sig och därmed förlorade hon sin inkomst. Priset höjs och därmed också kostnaderna för resor.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; Formellt; markerar följd. Fast uttryck: 'Därmed basta'.",
+    "imageHint": "Two events linked by arrow showing consequence",
+    "mochiId": "6oklR8O7"
+  },
+  {
+    "word": "vän",
+    "english": "friend",
+    "examples": "Hon är min bästa vän.\n(She is my best friend.)\n\nJag träffar en gammal vän i kväll.\n(I'm meeting an old friend tonight.)",
+    "audio": "Hon är min bästa vän. Jag träffar en gammal vän i kväll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en vän, vännen, vänner, vännerna (common noun)",
+    "imageHint": "Two coffee mugs on table, shared notebook, cozy cafe",
+    "mochiId": "7SNzHS6B"
+  },
+  {
+    "word": "dela",
+    "english": "share; divide; split",
+    "examples": "Kan du dela dokumentet med mig?\n(Can you share the document with me?)\n\nVi delade pizzan i fyra bitar.\n(We divided the pizza into four pieces.)",
+    "audio": "Kan du dela dokumentet med mig? Vi delade pizzan i fyra bitar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "delar/delade/delat (verb)",
+    "mochiId": "AiljmPHG"
+  },
+  {
+    "word": "grund",
+    "english": "basis; reason; foundation; shallow",
+    "examples": "Det finns ingen grund för klagomålet.\n(There is no basis for the complaint.)\n\nVattnet är grunt nära stranden.\n(The water is shallow near the shore.)",
+    "audio": "Det finns ingen grund för klagomålet. Vattnet är grunt nära stranden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en grund, grunden, grunder (noun); grund, grunt, grunda (adj); Very common in ‘på grund av’ = because of.",
+    "imageHint": "Shallow lake near shore with visible sandy bottom",
+    "mochiId": "CZNlLztH"
+  },
+  {
+    "word": "runt",
+    "english": "around; about (approximately)",
+    "examples": "Vi gick runt sjön.\n(We walked around the lake.)\n\nDet var runt hundra deltagare.\n(There were about a hundred participants.)",
+    "audio": "Vi gick runt sjön. Det var runt hundra deltagare.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "oböjligt (preposition/adverb)",
+    "imageHint": "Footpath circling a lake with arrows around",
+    "mochiId": "T2rXKeNT"
+  },
+  {
+    "word": "framtid",
+    "english": "future; prospects",
+    "examples": "Jag tänker mycket på min framtid.\n(I think a lot about my future.)\n\nVi sparar pengar för framtiden.\n(We save money for the future.)",
+    "audio": "Jag tänker mycket på min framtid. Vi sparar pengar för framtiden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en framtid, framtiden, framtider, framtiderna (common noun)",
+    "imageHint": "Sunrise over road leading into distant horizon",
+    "mochiId": "n4MHtYTd"
+  },
+  {
+    "word": "köra",
+    "english": "to drive",
+    "examples": "Kan du köra bil?\n(Can you drive a car?)\n\nKör försiktigt!\n(Drive carefully!)",
+    "audio": "Kan du köra bil? Kör försiktigt!",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "CZYcFsNu",
+    "notes": "kör/körde/kört"
+  },
+  {
+    "word": "etikett",
+    "english": "label; tag; etiquette",
+    "examples": "Glöm inte att sätta en etikett på paketet.\n(Don't forget to put a label on the package.)\n\nDet strider mot god etikett att avbryta talaren.\n(It goes against etiquette to interrupt the speaker.)",
+    "audio": "Glöm inte att sätta en etikett på paketet. Det strider mot god etikett att avbryta talaren.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en etikett, etiketten, etiketter (common noun)",
+    "imageHint": "Glass bottle on shelf with paper label close-up",
+    "mochiId": "SyqbNKkw"
+  },
+  {
+    "word": "fri",
+    "english": "free; unrestricted; free from",
+    "examples": "Du är fri att gå nu.\n(You are free to go now.)\n\nDenna produkt är fri från gluten.\n(This product is free from gluten.)",
+    "audio": "Du är fri att gå nu. Denna produkt är fri från gluten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fri/fritt/fria; friare; friast/friaste (adjective)",
+    "imageHint": "Unlocked chain on fence, open landscape beyond",
+    "mochiId": "ynNPWsLt"
+  },
+  {
+    "word": "behov",
+    "english": "need; requirement; necessity",
+    "examples": "Företaget anpassar tjänsten efter dina behov.\n(The company tailors the service to your needs.)\n\nVi har ett stort behov av fler lägenheter.\n(We have a great need for more apartments.)",
+    "audio": "Företaget anpassar tjänsten efter dina behov. Vi har ett stort behov av fler lägenheter.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett behov, behovet, behov, behoven (neuter noun)",
+    "imageHint": "Desk with checklist of needs and prioritized items",
+    "mochiId": "kDDKIJq8"
+  },
+  {
+    "word": "timme",
+    "english": "hour",
+    "examples": "Jag är tillbaka om en timme.\n(I'll be back in an hour.)\n\nMötet tog två timmar.\n(The meeting took two hours.)",
+    "audio": "Jag är tillbaka om en timme. Mötet tog två timmar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en timme, timmen, timmar, timmarna (common noun)",
+    "imageHint": "Analog wall clock showing one-hour interval, sunny room",
+    "mochiId": "REBQrR20"
+  },
+  {
+    "word": "hoppas",
+    "english": "to hope",
+    "examples": "Jag hoppas det blir bra.\n(I hope it will be good.)\n\nVi hoppas på sol.\n(We hope for sun.)",
+    "audio": "Jag hoppas det blir bra. Vi hoppas på sol.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "hoppas/hoppades/hoppats (deponent)",
+    "mochiId": "RyiB10iq"
+  },
+  {
+    "word": "ensam",
+    "english": "alone; lonely",
+    "examples": "Jag vill vara ensam en stund.\n(I want to be alone for a while.)\n\nHon känner sig ensam i den nya staden.\n(She feels lonely in the new city.)",
+    "audio": "Jag vill vara ensam en stund. Hon känner sig ensam i den nya staden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ensam/ensamt/ensamma (adjective)",
+    "imageHint": "empty bench in quiet park at dusk",
+    "mochiId": "4xLrg3We"
+  },
+  {
+    "word": "snart",
+    "english": "soon; shortly",
+    "examples": "Jag kommer snart.\n(I'll come soon.)\n\nMaten är snart klar.\n(The food is soon ready.)",
+    "audio": "Jag kommer snart. Maten är snart klar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (oböjligt); Time adverb for near future; also in 'så snart (som)'.",
+    "imageHint": "Clock nearing the hour, sunset approaching over city skyline",
+    "mochiId": "yFWR08fW"
+  },
+  {
+    "word": "förklara",
+    "english": "explain; clarify",
+    "examples": "Kan du förklara hur det fungerar?\n(Can you explain how it works?)\n\nLäkaren förklarade resultatet på ett enkelt sätt.\n(The doctor explained the result in a simple way.)",
+    "audio": "Kan du förklara hur det fungerar? Läkaren förklarade resultatet på ett enkelt sätt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "förklarar/förklarade/förklarat (regular verb)",
+    "imageHint": "Whiteboard with diagrams, arrows, and labeled steps",
+    "mochiId": "ZHeWQBAu"
+  },
+  {
+    "word": "ledning",
+    "english": "cable; wire; pipe; leadership; guidance; lead (score)",
+    "examples": "Elektrikern bytte en trasig ledning i taket.\n(The electrician replaced a broken wire in the ceiling.)\n\nUnder hennes ledning blev projektet klart i tid.\n(Under her leadership, the project was finished on time.)",
+    "audio": "Elektrikern bytte en trasig ledning i taket. Under hennes ledning blev projektet klart i tid.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en ledning, ledningen, ledningar (common noun)",
+    "imageHint": "Coiled electrical wire and water pipe in utility room",
+    "mochiId": "p5jahreA"
+  },
+  {
+    "word": "intresse",
+    "english": "interest; hobby; stake",
+    "examples": "Jag har ett stort intresse för musik.\n(I have a strong interest in music.)\n\nDet ligger i vårt intresse att spara pengar.\n(It is in our interest to save money.)",
+    "audio": "Jag har ett stort intresse för musik. Det ligger i vårt intresse att spara pengar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett intresse, intresset, intressen (neuter noun)",
+    "imageHint": "Books, camera, guitar and notes on a desk",
+    "mochiId": "LPZEj1Iz"
+  },
+  {
+    "word": "tvinga",
+    "english": "force; compel",
+    "examples": "Chefen försökte tvinga mig att jobba över.\n(The boss tried to force me to work overtime.)\n\nHon blev tvingad att sälja huset.\n(She was forced to sell the house.)",
+    "audio": "Chefen försökte tvinga mig att jobba över. Hon blev tvingad att sälja huset.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "tvinga/tvingar/tvingade/tvingat; tvingad; tvungen",
+    "imageHint": "Heavy chain and padlock tightly securing a gate",
+    "mochiId": "yKjX57wG"
+  },
+  {
+    "word": "påverka",
+    "english": "affect; influence",
+    "examples": "Vädret påverkar mitt humör.\n(The weather affects my mood.)\n\nHur kan vi påverka resultatet?\n(How can we influence the result?)",
+    "audio": "Vädret påverkar mitt humör. Hur kan vi påverka resultatet?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "påverka/påverkade/påverkat (reg. verb)",
+    "imageHint": "Falling dominoes causing chain reaction among wooden blocks",
+    "mochiId": "tMS1BXE1"
+  },
+  {
+    "word": "anledning",
+    "english": "reason; cause; grounds",
+    "examples": "Det finns ingen anledning att oroa sig.\n(There is no reason to worry.)\n\nVad är anledningen till förseningen?\n(What is the reason for the delay?)",
+    "audio": "Det finns ingen anledning att oroa sig. Vad är anledningen till förseningen?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en anledning, anledningen, anledningar (common noun)",
+    "imageHint": "Delayed train on platform, station clock, explanatory notice",
+    "mochiId": "iXWu0x0Q"
+  },
+  {
+    "word": "titta",
+    "english": "look; watch",
+    "examples": "Kan du titta på det här?\n(Can you look at this?)\n\nVi tittar på film ikväll.\n(We're watching a movie tonight.)",
+    "audio": "Kan du titta på det här? Vi tittar på film ikväll.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "titta/tittar/tittade/tittat (verb); Often with 'på': titta på något. More active than 'se'.",
+    "imageHint": "Binoculars on windowsill facing birds outside",
+    "mochiId": "aHJvQhQo"
+  },
+  {
+    "word": "minska",
+    "english": "decrease; reduce",
+    "examples": "Företaget vill minska sina kostnader.\n(The company wants to reduce its costs.)\n\nTrafiken minskade under sommaren.\n(Traffic decreased during the summer.)",
+    "audio": "Företaget vill minska sina kostnader. Trafiken minskade under sommaren.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "minskar/minskade/minskat (verb)",
+    "imageHint": "Declining line graph and shrinking bar chart, fewer boxes",
+    "mochiId": "qNIKnl7c"
+  },
+  {
+    "word": "i alla fall",
+    "english": "anyway; in any case; at least",
+    "examples": "Vi blir sena, men vi åker i alla fall.\n(We'll be late, but we're going anyway.)\n\nDet är inte perfekt, men det fungerar i alla fall.\n(It's not perfect, but at least it works.)",
+    "audio": "Vi blir sena, men vi åker i alla fall. Det är inte perfekt, men det fungerar i alla fall.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverbial fras; oföränderlig",
+    "imageHint": "Rainy street, bus driving onward despite weather",
+    "mochiId": "UI0iPvel"
+  },
+  {
+    "word": "däremot",
+    "english": "however; on the other hand; instead",
+    "examples": "Jag kan inte imorgon; däremot kan jag på fredag.\n(I can’t tomorrow; however, I can on Friday.)\n\nBussen var sen, däremot kom tåget i tid.\n(The bus was late; however, the train was on time.)",
+    "audio": "Jag kan inte imorgon; däremot kan jag på fredag. Bussen var sen, däremot kom tåget i tid.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable)",
+    "imageHint": "Cold morning vs warm afternoon, thermometer and sky",
+    "mochiId": "AuCqMgEM"
+  },
+  {
+    "word": "direkt",
+    "english": "direct; straight; immediately",
+    "examples": "Han gav ett direkt svar.\n(He gave a direct answer.)\n\nVi åkte hem direkt efter mötet.\n(We went home immediately after the meeting.)",
+    "audio": "Han gav ett direkt svar. Vi åkte hem direkt efter mötet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; adj: direkt/direkt/direkta; mer/mest direkt",
+    "imageHint": "Straight road leading directly to a building at sunset",
+    "mochiId": "i3vDAIXJ"
+  },
+  {
+    "word": "ekonomi",
+    "english": "economy; finances; economics",
+    "examples": "Vi måste se över vår ekonomi innan vi reser.\n(We need to review our finances before we travel.)\n\nHon pluggar ekonomi på universitetet.\n(She studies economics at the university.)",
+    "audio": "Vi måste se över vår ekonomi innan vi reser. Hon pluggar ekonomi på universitetet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en ekonomi, ekonomin, ekonomier, ekonomierna (common noun)",
+    "imageHint": "graphs, coins, budget notebook, calculator on desk",
+    "mochiId": "eTmuoaGy"
+  },
+  {
+    "word": "bestämma",
+    "english": "decide; determine; be in charge of",
+    "examples": "Vi måste bestämma tid för mötet.\n(We need to decide a time for the meeting.)\n\nHon bestämde sig för att stanna hemma.\n(She decided to stay home.)",
+    "audio": "Vi måste bestämma tid för mötet. Hon bestämde sig för att stanna hemma.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "bestämma/bestämmer/bestämde/bestämt (verb)",
+    "imageHint": "Calendar with circled date and checklist on desk",
+    "mochiId": "v5rZOwbX"
+  },
+  {
+    "word": "skicka",
+    "english": "send; mail",
+    "examples": "Kan du skicka mejlet igen?\n(Can you send the email again?)\n\nSkicka filen till mig, tack.\n(Send the file to me, please.)",
+    "audio": "Kan du skicka mejlet igen? Skicka filen till mig, tack.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "skicka/skickar/skickade/skickat (regular verb); Use 'till' for recipient; e.g., skicka ett mejl/SMS/paket.",
+    "imageHint": "smartphone screen displaying sent email confirmation",
+    "mochiId": "JFNN3zkE"
+  },
+  {
+    "word": "trots",
+    "english": "despite; in spite of; defiance",
+    "examples": "Vi gick ut trots regnet.\n(We went out despite the rain.)\n\nAv ren trots vägrade han att be om ursäkt.\n(Out of sheer defiance he refused to apologize.)",
+    "audio": "Vi gick ut trots regnet. Av ren trots vägrade han att be om ursäkt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition; ett trots, trotset (substantiv)",
+    "imageHint": "soccer ball on muddy field in heavy rain",
+    "mochiId": "6qkb7ew9"
+  },
+  {
+    "word": "åsikt",
+    "english": "opinion; view",
+    "examples": "Vad är din åsikt om förslaget?\n(What is your opinion about the proposal?)\n\nHon ändrade åsikt efter mötet.\n(She changed her opinion after the meeting.)",
+    "audio": "Vad är din åsikt om förslaget? Hon ändrade åsikt efter mötet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en åsikt, åsikten, åsikter, åsikterna (common noun)",
+    "imageHint": "newspapers, podium, opposing arrows on chalkboard",
+    "mochiId": "j2TQOIVe"
+  },
+  {
+    "word": "diskussion",
+    "english": "discussion; debate",
+    "examples": "Vi hade en lång diskussion om budgeten.\n(We had a long discussion about the budget.)\n\nDiskussionen ledde till en bra lösning.\n(The discussion led to a good solution.)",
+    "audio": "Vi hade en lång diskussion om budgeten. Diskussionen ledde till en bra lösning.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en diskussion, diskussionen, diskussioner, diskussionerna (common noun); Often with 'om' + topic. 'Debatt' = public/formal argument.",
+    "imageHint": "Conference table, papers, whiteboard with notes, coffee cups",
+    "mochiId": "KK4xXUm1"
+  },
+  {
+    "word": "rad",
+    "english": "row; line (of text); series",
+    "examples": "Skriv ditt namn på första raden.\n(Write your name on the first line.)\n\nVi hade tre möten i rad.\n(We had three meetings in a row.)",
+    "audio": "Skriv ditt namn på första raden. Vi hade tre möten i rad.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en rad, raden, rader, raderna (common noun); på rad = arranged side by side; i rad = consecutively",
+    "imageHint": "Chairs arranged in a neat row, empty hallway",
+    "mochiId": "3tSxc3XO"
+  },
+  {
+    "word": "faktum",
+    "english": "fact",
+    "examples": "Det är ett faktum att priserna ökar.\n(It is a fact that prices are rising.)\n\nHon ignorerade faktumet att mötet redan var över.\n(She ignored the fact that the meeting was already over.)",
+    "audio": "Det är ett faktum att priserna ökar. Hon ignorerade faktumet att mötet redan var över.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett faktum, faktumet, fakta (neuter noun)",
+    "imageHint": "Open notebook, magnifying glass, documents labeled facts on desk",
+    "mochiId": "cTzhvaDr"
+  },
+  {
+    "word": "tidning",
+    "english": "newspaper; magazine (colloq.)",
+    "examples": "Jag läser tidningen varje morgon.\n(I read the newspaper every morning.)\n\nHon köpte en tidning på stationen.\n(She bought a newspaper at the station.)",
+    "audio": "Jag läser tidningen varje morgon. Hon köpte en tidning på stationen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en tidning, tidningen, tidningar, tidningarna (common noun)",
+    "imageHint": "Stack of newspapers on wooden table",
+    "mochiId": "ptqBBJTs"
+  },
+  {
+    "word": "mening",
+    "english": "sentence; meaning; point; opinion",
+    "examples": "Kan du skriva en mening till?\n(Can you write one more sentence?)\n\nEnligt min mening är priset för högt.\n(In my opinion, the price is too high.)",
+    "audio": "Kan du skriva en mening till? Enligt min mening är priset för högt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en mening, meningen, meningar (common noun)",
+    "imageHint": "Open book with highlighted sentence and question mark",
+    "mochiId": "fynWbHqC"
+  },
+  {
+    "word": "utanför",
+    "english": "outside; outside of; left out",
+    "examples": "Vi väntade utanför huset.\n(We waited outside the house.)\n\nHan känner sig utanför i gruppen.\n(He feels left out in the group.)",
+    "audio": "Vi väntade utanför huset. Han känner sig utanför i gruppen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/preposition (no inflection)",
+    "imageHint": "Building entrance with gate, car parked outside on street",
+    "mochiId": "nnp1es3Z"
+  },
+  {
+    "word": "gemensam",
+    "english": "shared; common; joint",
+    "examples": "Vi har ett gemensamt mål.\n(We have a common goal.)\n\nBeslutet togs gemensamt.\n(The decision was made jointly.)",
+    "audio": "Vi har ett gemensamt mål. Beslutet togs gemensamt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "gemensam/gemensamt/gemensamma; gemensammare; gemensammast (adjective)",
+    "imageHint": "Shared kitchen with labeled shelves and utensils",
+    "mochiId": "p24boa9X"
+  },
+  {
+    "word": "klar",
+    "english": "clear; ready; finished",
+    "examples": "Är du klar?\n(Are you ready?)\n\nVattnet är klart och kallt.\n(The water is clear and cold.)",
+    "audio": "Är du klar? Vattnet är klart och kallt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "klar/klart/klara; klarare/klarast (adjective)",
+    "imageHint": "Clear glass of water on sunny windowsill",
+    "mochiId": "LhVS63mk"
+  },
+  {
+    "word": "nummer",
+    "english": "number; issue (magazine); phone number",
+    "examples": "Vad är ditt nummer?\n(What's your number?)\n\nJag ringde fel nummer.\n(I called the wrong number.)",
+    "audio": "Vad är ditt nummer? Jag ringde fel nummer.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett nummer, numret, nummer, numren (neuter noun)",
+    "imageHint": "Apartment door with metal number and mailboxes",
+    "mochiId": "Z3awEoQL"
+  },
+  {
+    "word": "allmän",
+    "english": "general; public; common",
+    "examples": "Allmänna val hålls vart fjärde år.\n(General elections are held every four years.)\n\nDet är allmänt känt att kaffe innehåller koffein.\n(It is generally known that coffee contains caffeine.)",
+    "audio": "Allmänna val hålls vart fjärde år. Det är allmänt känt att kaffe innehåller koffein.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "allmän/allmänt/allmänna; allmännare/allmännast (adjective)",
+    "imageHint": "Empty polling station with ballot box and Swedish flag",
+    "mochiId": "s5WDLY53"
+  },
+  {
+    "word": "musik",
+    "english": "music",
+    "examples": "Jag lyssnar på musik varje dag.\n(I listen to music every day.)\n\nMusiken var för hög på festen.\n(The music was too loud at the party.)",
+    "audio": "Jag lyssnar på musik varje dag. Musiken var för hög på festen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "musik, musiken (ingen plural) (common noun)",
+    "imageHint": "vinyl records, headphones, and sheet music on table",
+    "mochiId": "Tl0bi21X"
+  },
+  {
+    "word": "ändra",
+    "english": "change; alter; edit",
+    "examples": "Jag måste ändra min plan.\n(I need to change my plan.)\n\nKan du ändra inställningarna i appen?\n(Can you change the settings in the app?)",
+    "audio": "Jag måste ändra min plan. Kan du ändra inställningarna i appen?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ändrar/ändrade/ändrat (verb)",
+    "imageHint": "Open document with crossed-out text and pencil eraser",
+    "mochiId": "u1aNeJtW"
+  },
+  {
+    "word": "träffa",
+    "english": "meet; hit",
+    "examples": "Jag ska träffa Anna efter jobbet.\n(I'm going to meet Anna after work.)\n\nBollen träffade fönstret.\n(The ball hit the window.)",
+    "audio": "Jag ska träffa Anna efter jobbet. Bollen träffade fönstret.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "träffar/träffade/träffat (verb); Common for meeting people; also means hitting something.",
+    "imageHint": "Café table with two coffee cups",
+    "mochiId": "EVhKeLsM"
+  },
+  {
+    "word": "ihop",
+    "english": "together; together with; in one piece",
+    "examples": "Vi flyttade ihop förra året.\n(We moved in together last year.)\n\nHåll papperen ihop med ett gem.\n(Keep the papers together with a paperclip.)",
+    "audio": "Vi flyttade ihop förra året. Håll papperen ihop med ett gem.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/partikel; oböjligt",
+    "imageHint": "Puzzle pieces joined together on a wooden table",
+    "mochiId": "wsk07nBW"
+  },
+  {
+    "word": "diskutera",
+    "english": "discuss; debate",
+    "examples": "Kan vi diskutera saken efter mötet?\n(Can we discuss the matter after the meeting?)\n\nDe diskuterade förslaget i flera timmar.\n(They discussed the proposal for several hours.)",
+    "audio": "Kan vi diskutera saken efter mötet? De diskuterade förslaget i flera timmar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "diskutera/diskuterar/diskuterade/diskuterat (verb)",
+    "imageHint": "Conference table with documents, laptop, charts, coffee cups",
+    "mochiId": "n7lDMSX0"
+  },
+  {
+    "word": "driva",
+    "english": "run (operate); drift; propel; tease (mock)",
+    "examples": "Hon driver ett litet café i stan.\n(She runs a small café in town.)\n\nSluta driva med mig, jag menar allvar.\n(Stop making fun of me, I'm serious.)",
+    "audio": "Hon driver ett litet café i stan. Sluta driva med mig, jag menar allvar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "driver/drev/drivit (irregular verb)",
+    "imageHint": "Wind pushing small boat toward sandy shore",
+    "mochiId": "CLMM3yXf"
+  },
+  {
+    "word": "sälja",
+    "english": "to sell",
+    "examples": "De säljer frukt.\n(They sell fruit.)\n\nVi ska sälja huset.\n(We're going to sell the house.)",
+    "audio": "De säljer frukt. Vi ska sälja huset.",
+    "tags": [
+      "swedish"
+    ],
+    "mochiId": "Hm2GVBNH",
+    "notes": "säljer/sålde/sålt (irregular)"
+  },
+  {
+    "word": "sakna",
+    "english": "miss; lack",
+    "examples": "Jag saknar dig varje dag.\n(I miss you every day.)\n\nProjektet saknar finansiering.\n(The project lacks funding.)",
+    "audio": "Jag saknar dig varje dag. Projektet saknar finansiering.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "sakna/saknar/saknade/saknat (verb)",
+    "imageHint": "empty chair at dinner table, framed photo on shelf",
+    "mochiId": "Vd70CqU9"
+  },
+  {
+    "word": "ifrån",
+    "english": "from; away from",
+    "examples": "Var kommer du ifrån?\n(Where are you from?)\n\nHåll dig ifrån kanten.\n(Stay away from the edge.)",
+    "audio": "Var kommer du ifrån? Håll dig ifrån kanten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition/adverb; no inflection",
+    "imageHint": "Road sign showing distance away from town, arrows",
+    "mochiId": "Eue2dgX7"
+  },
+  {
+    "word": "länka",
+    "english": "to link; to hyperlink",
+    "examples": "Kan du länka till källan?\n(Can you link to the source?)\n\nJag länkar artikeln i chatten.\n(I'll link the article in the chat.)",
+    "audio": "Kan du länka till källan? Jag länkar artikeln i chatten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "länka/länkar/länkade/länkat (regular verb); Common online; often used with 'till' for the target.",
+    "imageHint": "Open browser with cursor over blue hyperlink",
+    "mochiId": "YlZKABbq"
+  },
+  {
+    "word": "kunskap",
+    "english": "knowledge; skills (pl.)",
+    "examples": "Kunskap är makt.\n(Knowledge is power.)\n\nHon har goda kunskaper i svenska.\n(She has good knowledge of Swedish.)",
+    "audio": "Kunskap är makt. Hon har goda kunskaper i svenska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en kunskap, kunskapen, kunskaper (common noun)",
+    "imageHint": "Library shelves, open book, glowing lightbulb symbolizing knowledge",
+    "mochiId": "5dtRzKrW"
+  },
+  {
+    "word": "snabbt",
+    "english": "quickly; fast (neuter)",
+    "examples": "Han körde snabbt för att hinna i tid.\n(He drove quickly to make it on time.)\n\nVi fick ett snabbt svar från supporten.\n(We got a quick response from support.)",
+    "audio": "Han körde snabbt för att hinna i tid. Vi fick ett snabbt svar från supporten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "snabb/snabbt/snabba; snabbare, snabbast (adj.; adv.); Common as adverb; as adj., only with ett-nouns.",
+    "imageHint": "Speeding car on highway, motion blur, clear sky",
+    "mochiId": "8Cl7hJAA"
+  },
+  {
+    "word": "amerikansk",
+    "english": "American",
+    "examples": "Hon köpte en amerikansk bil.\n(She bought an American car.)\n\nVi åt amerikansk frukost på hotellet.\n(We had an American breakfast at the hotel.)",
+    "audio": "Hon köpte en amerikansk bil. Vi åt amerikansk frukost på hotellet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "amerikansk/amerikanskt/amerikanska (adjektiv); Syftar oftast på USA i vardagligt språk.",
+    "imageHint": "American flag beside classic car on highway",
+    "mochiId": "blvBrCZy"
+  },
+  {
+    "word": "tyda",
+    "english": "interpret; decipher",
+    "examples": "Det är svårt att tyda hans handstil.\n(It's hard to decipher his handwriting.)\n\nSiffrorna tyder på en förbättring.\n(The numbers suggest an improvement.)",
+    "audio": "Det är svårt att tyda hans handstil. Siffrorna tyder på en förbättring.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "tyda/tyder/tydde/tytt (verb); Often with 'på': tyda på = indicate, suggest.",
+    "imageHint": "Close-up of handwritten note with magnifying glass decoding",
+    "mochiId": "Fc7nbl7x"
+  },
+  {
+    "word": "naturligtvis",
+    "english": "of course; naturally",
+    "examples": "Naturligtvis får du låna bilen.\n(Of course you can borrow the car.)\n\nDet är naturligtvis viktigt att vi är i tid.\n(It is of course important that we are on time.)",
+    "audio": "Naturligtvis får du låna bilen. Det är naturligtvis viktigt att vi är i tid.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb",
+    "imageHint": "Sun rising in the east with compass",
+    "mochiId": "bpUpeFtb"
+  },
+  {
+    "word": "skäl",
+    "english": "reason; grounds; justification",
+    "examples": "Har du något skäl att tro det?\n(Do you have any reason to believe that?)\n\nAv säkerhetsskäl måste dörren hållas låst.\n(For safety reasons, the door must be kept locked.)",
+    "audio": "Har du något skäl att tro det? Av säkerhetsskäl måste dörren hållas låst.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett skäl, skälet, skäl, skälen (neuter noun)",
+    "imageHint": "Locked office door with safety sign and notice",
+    "mochiId": "rdIxP0oC"
+  },
+  {
+    "word": "fin",
+    "english": "nice; fine; elegant; posh",
+    "examples": "Vilken fin tröja du har!\n(What a nice sweater you have!)\n\nDet här vinet är finare än det där.\n(This wine is nicer than that one.)",
+    "audio": "Vilken fin tröja du har! Det här vinet är finare än det där.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fin/fint/fina; finare/finast (adjective)",
+    "imageHint": "Elegant dining table with fine china, linen, candles",
+    "mochiId": "Srm66uTG"
+  },
+  {
+    "word": "genomföra",
+    "english": "carry out; implement; conduct",
+    "examples": "Regeringen planerar att genomföra reformen nästa år.\n(The government plans to implement the reform next year.)\n\nVi hann genomföra projektet i tid.\n(We managed to complete the project on time.)",
+    "audio": "Regeringen planerar att genomföra reformen nästa år. Vi hann genomföra projektet i tid.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "genomför/genomförde/genomfört (verb)",
+    "imageHint": "Clipboard checklist, completed tasks, project plan documents",
+    "mochiId": "QmK6e2YF"
+  },
+  {
+    "word": "liksom",
+    "english": "like; as; kind of",
+    "examples": "Det var liksom konstigt.\n(It was kind of weird.)\n\nLiksom sin syster gillar han att läsa.\n(Just like his sister, he likes to read.)",
+    "audio": "Det var liksom konstigt. Liksom sin syster gillar han att läsa.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "oböjligt (konj./partikel)",
+    "imageHint": "Two matching leaves side by side comparison",
+    "mochiId": "urIWdve4"
+  },
+  {
+    "word": "före",
+    "english": "before; ahead of",
+    "examples": "Vi ses före lunch.\n(See you before lunch.)\n\nDu kan gå före, jag kommer strax.\n(You can go ahead; I'll be there shortly.)",
+    "audio": "Vi ses före lunch. Du kan gå före, jag kommer strax.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "preposition/adverb; no inflection",
+    "imageHint": "Clock and calendar indicating time before a meeting",
+    "mochiId": "5ax5o0T3"
+  },
+  {
+    "word": "enkel",
+    "english": "simple; easy; single/one-way",
+    "examples": "Det är en enkel uppgift.\n(It's a simple task.)\n\nVi köpte en enkel biljett till Stockholm.\n(We bought a one-way ticket to Stockholm.)",
+    "audio": "Det är en enkel uppgift. Vi köpte en enkel biljett till Stockholm.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "enkel/enkelt/enkla; enklare; enklast (adjective)",
+    "imageHint": "One-way train ticket on plain minimalist desk",
+    "mochiId": "CFzvO3i3"
+  },
+  {
+    "word": "alls",
+    "english": "at all; in any way",
+    "examples": "Det var inte alls svårt.\n(It wasn't hard at all.)\n\nFinns det någon risk alls?\n(Is there any risk at all?)",
+    "audio": "Det var inte alls svårt. Finns det någon risk alls?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb; no inflection",
+    "imageHint": "empty cupboard with no food at all",
+    "mochiId": "UUPFM1UG"
+  },
+  {
+    "word": "pris",
+    "english": "price; prize; award",
+    "examples": "Vad är priset på den här jackan?\n(What is the price of this jacket?)\n\nHon vann första pris i tävlingen.\n(She won first prize in the competition.)",
+    "audio": "Vad är priset på den här jackan? Hon vann första pris i tävlingen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett pris, priset, priser, priserna (neuter noun); Means both price and prize; context shows which.",
+    "mochiId": "bZH6ZJK2"
+  },
+  {
+    "word": "räkna",
+    "english": "count; calculate; count on",
+    "examples": "Kan du räkna till tio?\n(Can you count to ten?)\n\nVi måste räkna ut kostnaden.\n(We need to calculate the cost.)",
+    "audio": "Kan du räkna till tio? Vi måste räkna ut kostnaden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "räkna/räknar/räknade/räknat",
+    "imageHint": "calculator and notebook with numbers on wooden desk",
+    "mochiId": "lDdhgS4c"
+  },
+  {
+    "word": "beskriva",
+    "english": "describe; depict",
+    "examples": "Kan du beskriva hur olyckan gick till?\n(Can you describe how the accident happened?)\n\nRapporten beskriver projektets mål och resultat.\n(The report describes the project's goals and results.)",
+    "audio": "Kan du beskriva hur olyckan gick till? Rapporten beskriver projektets mål och resultat.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "beskriver/beskrev/beskrivit (irreg verb); Takes direct object; often 'beskriva ngt (för ngn)'.",
+    "imageHint": "Open notebook with written description of mountain landscape",
+    "mochiId": "PJG4xTtB"
+  },
+  {
+    "word": "hem",
+    "english": "home; homeward(s)",
+    "examples": "Jag vill gå hem nu.\n(I want to go home now.)\n\nDet här är mitt hem.\n(This is my home.)",
+    "audio": "Jag vill gå hem nu. Det här är mitt hem.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett hem, hemmet, hem, hemmen; adverb; Hem=direction; hemma=location. Don't use 'till' before hem.",
+    "imageHint": "Warm-lit cozy home exterior at dusk, snowy yard",
+    "mochiId": "PETB67lK"
+  },
+  {
+    "word": "möta",
+    "english": "meet, encounter, face",
+    "examples": "Jag mötte henne på gatan.\n(I met her on the street.)\n\nVi möter hårt motstånd just nu.\n(We are facing strong resistance right now.)",
+    "audio": "Jag mötte henne på gatan. Vi möter hårt motstånd just nu.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "möter/mötte/mött (verb)",
+    "imageHint": "Converging paths meeting at forest crossroads at dusk",
+    "mochiId": "JmC2whRG"
+  },
+  {
+    "word": "såsom",
+    "english": "such as; like; as",
+    "examples": "Vissa frukter, såsom äpplen och päron, är billiga.\n(Certain fruits, such as apples and pears, are cheap.)\n\nSåsom ansvarig måste du godkänna planen.\n(As the person responsible, you must approve the plan.)",
+    "audio": "Vissa frukter, såsom äpplen och päron, är billiga. Såsom ansvarig måste du godkänna planen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "konjunktion (oföränderlig)",
+    "imageHint": "Shopping list highlighting fruits such as apples and pears",
+    "mochiId": "4roxOA8I"
+  },
+  {
+    "word": "idé",
+    "english": "idea, notion",
+    "examples": "Det var en bra idé.\n(That was a good idea.)\n\nDet är ingen idé att oroa sig.\n(There's no point worrying.)",
+    "audio": "Det var en bra idé. Det är ingen idé att oroa sig.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en idé, idén, idéer, idéerna (common noun)",
+    "imageHint": "Glowing light bulb above open notebook and pen",
+    "mochiId": "dyz449GV"
+  },
+  {
+    "word": "förra",
+    "english": "last; previous; former",
+    "examples": "Jag var sjuk förra veckan.\n(I was sick last week.)\n\nDen förre tränaren lämnade klubben i våras.\n(The former coach left the club last spring.)",
+    "audio": "Jag var sjuk förra veckan. Den förre tränaren lämnade klubben i våras.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "förre (masc sg), förra (def sg/pl) (adjective/determiner)",
+    "imageHint": "Wall calendar with previous week highlighted in red",
+    "mochiId": "ORaeKFw3"
+  },
+  {
+    "word": "tjänst",
+    "english": "favor; service; position/job",
+    "examples": "Kan du göra mig en tjänst?\n(Can you do me a favor?)\n\nHan fick en tjänst på universitetet.\n(He got a position at the university.)",
+    "audio": "Kan du göra mig en tjänst? Han fick en tjänst på universitetet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en tjänst, tjänsten, tjänster, tjänsterna (common noun)",
+    "imageHint": "Office desk with employment contract and service request forms",
+    "mochiId": "0DjYZCLB"
+  },
+  {
+    "word": "heta",
+    "english": "be called; be named",
+    "examples": "Jag heter Anna.\n(My name is Anna.)\n\nFöretaget heter Nordic AB.\n(The company is called Nordic AB.)",
+    "audio": "Jag heter Anna. Företaget heter Nordic AB.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "heter/hette/hetat (irregular verb)",
+    "imageHint": "Office door with nameplate reading 'Nordic AB'",
+    "mochiId": "diD7tXTf"
+  },
+  {
+    "word": "kultur",
+    "english": "culture",
+    "examples": "Sveriges kultur är mångsidig och levande.\n(Sweden's culture is diverse and vibrant.)\n\nFöretaget har en stark kultur som främjar samarbete.\n(The company has a strong culture that promotes cooperation.)",
+    "audio": "Sveriges kultur är mångsidig och levande. Företaget har en stark kultur som främjar samarbete.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en kultur, kulturen, kulturer (common noun)",
+    "imageHint": "museum gallery with paintings, pottery and textiles",
+    "mochiId": "Q3q2y3cB"
+  },
+  {
+    "word": "äta",
+    "english": "to eat",
+    "examples": "Jag äter frukost varje morgon.\n(I eat breakfast every morning.)\n\nVi åt på en liten restaurang igår.\n(We ate at a small restaurant yesterday.)",
+    "audio": "Jag äter frukost varje morgon. Vi åt på en liten restaurang igår.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "äter/åt/ätit (irregular verb)",
+    "imageHint": "Dinner table with bread, salad, soup, cutlery, glass",
+    "mochiId": "XPF0jtJX"
+  },
+  {
+    "word": "syfte",
+    "english": "purpose; aim; objective",
+    "examples": "Vad är syftet med projektet?\n(What is the purpose of the project?)\n\nÅtgärderna infördes i syfte att minska utsläppen.\n(The measures were introduced to reduce emissions.)",
+    "audio": "Vad är syftet med projektet? Åtgärderna infördes i syfte att minska utsläppen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett syfte, syftet, syften, syftena (neuter noun); Often in 'syftet med...' or 'i syfte att + infinitive'.",
+    "imageHint": "Bullseye target with project plan and checklist.",
+    "mochiId": "wyNlb501"
+  },
+  {
+    "word": "flytta",
+    "english": "move, relocate",
+    "examples": "Vi ska flytta till Göteborg i sommar.\n(We are going to move to Gothenburg this summer.)\n\nKan du hjälpa mig att flytta bordet?\n(Can you help me move the table?)",
+    "audio": "Vi ska flytta till Göteborg i sommar. Kan du hjälpa mig att flytta bordet?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "flyttar/flyttade/flyttat (verb)",
+    "mochiId": "reHmXr8A"
+  },
+  {
+    "word": "ute",
+    "english": "outside; outdoors; out",
+    "examples": "Det är kallt ute idag.\n(It's cold outside today.)\n\nVi sitter ute på balkongen.\n(We're sitting outside on the balcony.)",
+    "audio": "Det är kallt ute idag. Vi sitter ute på balkongen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb",
+    "imageHint": "Empty snowy courtyard with benches, cold outside",
+    "mochiId": "ZYaOjHlX"
+  },
+  {
+    "word": "utgöra",
+    "english": "constitute; make up; form",
+    "examples": "Detta utgör inget hinder.\n(This does not constitute an obstacle.)\n\nKostnaderna utgör cirka tio procent av budgeten.\n(The costs make up about ten percent of the budget.)",
+    "audio": "Detta utgör inget hinder. Kostnaderna utgör cirka tio procent av budgeten.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "utgör/utgjorde/utgjort (irreg. verb)",
+    "imageHint": "Pie chart showing costs forming part of budget",
+    "mochiId": "fkY8MMLC"
+  },
+  {
+    "word": "lätt",
+    "english": "easy; light; easily; lightly; low-fat",
+    "examples": "Det är lätt att glömma nycklarna.\n(It's easy to forget the keys.)\n\nVäskan är lätt, jag kan bära den själv.\n(The bag is light; I can carry it myself.)",
+    "audio": "Det är lätt att glömma nycklarna. Väskan är lätt, jag kan bära den själv.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "lätt/lätt/lätta; lättare; lättast; Adj and adverb; common in compounds: lättöl, lättmjölk.",
+    "imageHint": "Feather on scale, simple puzzle, low-fat milk carton",
+    "mochiId": "Nb321Yvi"
+  },
+  {
+    "word": "förälder",
+    "english": "parent",
+    "examples": "Hon är ensamstående förälder.\n(She is a single parent.)\n\nMina föräldrar kommer på besök i helgen.\n(My parents are coming to visit this weekend.)",
+    "audio": "Hon är ensamstående förälder. Mina föräldrar kommer på besök i helgen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en förälder, föräldern, föräldrar (common noun); Often used in the plural: föräldrar.",
+    "mochiId": "DVqDj48w"
+  },
+  {
+    "word": "marknad",
+    "english": "market; marketplace",
+    "examples": "Vi möts på marknaden klockan tio.\n(Let's meet at the market at ten.)\n\nBolaget vill in på den norska marknaden.\n(The company wants to enter the Norwegian market.)",
+    "audio": "Vi möts på marknaden klockan tio. Bolaget vill in på den norska marknaden.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en marknad, marknaden, marknader (common noun)",
+    "imageHint": "Town square market stalls, fruit, vegetables, tents",
+    "mochiId": "dJ0fjd4L"
+  },
+  {
+    "word": "nämligen",
+    "english": "namely; you see; the reason is",
+    "examples": "Jag kan inte komma i kväll; jag är nämligen sjuk.\n(I can’t come tonight; I’m sick, you see.)\n\nTa med kontanter – kaféet tar nämligen inte kort.\n(Bring cash – the café doesn’t take cards, you see.)",
+    "audio": "Jag kan inte komma i kväll; jag är nämligen sjuk. Ta med kontanter – kaféet tar nämligen inte kort.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection)",
+    "imageHint": "Notebook with explanation notes, arrows linking causes and effects",
+    "mochiId": "W1pFdWLP"
+  },
+  {
+    "word": "tydlig",
+    "english": "clear, explicit",
+    "examples": "Instruktionerna var tydliga och lätta att följa.\n(The instructions were clear and easy to follow.)\n\nVar tydlig med vad du vill.\n(Be explicit about what you want.)",
+    "audio": "Instruktionerna var tydliga och lätta att följa. Var tydlig med vad du vill.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "tydlig/tydligt/tydliga (adjective)",
+    "imageHint": "Instruction manual with bold headings and highlighted steps",
+    "mochiId": "X37SkejJ"
+  },
+  {
+    "word": "utbildning",
+    "english": "education; training",
+    "examples": "Företaget erbjuder intern utbildning för nyanställda.\n(The company offers in-house training for new employees.)\n\nHon går en utbildning till sjuksköterska.\n(She is taking a program to become a nurse.)",
+    "audio": "Företaget erbjuder intern utbildning för nyanställda. Hon går en utbildning till sjuksköterska.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en utbildning, utbildningen, utbildningar, utbildningarna; Used for general education and specific training programs.",
+    "imageHint": "Classroom with books, chalkboard, diplomas, training materials",
+    "mochiId": "hQ4uqSPm"
+  },
+  {
+    "word": "röra",
+    "english": "stir; touch; move; mess; spread",
+    "examples": "Rör om soppan då och då.\n(Stir the soup now and then.)\n\nDet blev en riktig röra i köket.\n(It turned into a real mess in the kitchen.)",
+    "audio": "Rör om soppan då och då. Det blev en riktig röra i köket.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "röra/rör/rörde/rört; en röra, röran, röror",
+    "imageHint": "Spoon stirring soup beside messy kitchen counter",
+    "mochiId": "EObwXdYA"
+  },
+  {
+    "word": "nivå",
+    "english": "level; standard; degree",
+    "examples": "Havsnivån stiger på grund av klimatförändringar.\n(Sea level is rising due to climate change.)\n\nKursen ligger på avancerad nivå.\n(The course is at an advanced level.)",
+    "audio": "Havsnivån stiger på grund av klimatförändringar. Kursen ligger på avancerad nivå.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en nivå, nivån, nivåer (common noun)",
+    "imageHint": "water level gauge at lake shoreline, marked scale",
+    "mochiId": "XkSK4uZZ"
+  },
+  {
+    "word": "mängd",
+    "english": "amount; quantity; a lot; set (math)",
+    "examples": "Det finns en mängd olika alternativ.\n(There are plenty of different options.)\n\nVi behöver mäta mängden vatten i tanken.\n(We need to measure the amount of water in the tank.)",
+    "audio": "Det finns en mängd olika alternativ. Vi behöver mäta mängden vatten i tanken.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en mängd, mängden, mängder, mängderna (common noun); Quantity/amount; often with stor/liten. In math: 'set'.",
+    "imageHint": "Piles of various items beside measuring scale",
+    "mochiId": "diZ3SNiC"
+  },
+  {
+    "word": "betydelse",
+    "english": "meaning; significance; importance",
+    "examples": "Vad är betydelsen av detta ord?\n(What is the meaning of this word?)\n\nDet har stor betydelse för projektet.\n(It is of great importance for the project.)",
+    "audio": "Vad är betydelsen av detta ord? Det har stor betydelse för projektet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en betydelse, betydelsen, betydelser (common noun)",
+    "imageHint": "Open dictionary page, word highlighted, meaning arrows",
+    "mochiId": "MesW2zFp"
+  },
+  {
+    "word": "kväll",
+    "english": "evening",
+    "examples": "Vi ses i kväll.\n(See you tonight.)\n\nPå kvällen brukar jag ta en promenad.\n(In the evenings I usually take a walk.)",
+    "audio": "Vi ses i kväll. På kvällen brukar jag ta en promenad.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en kväll, kvällen, kvällar, kvällarna (common noun); i kväll = tonight; på kvällen = in the evenings (habitual).",
+    "imageHint": "Calm sunset over Swedish street with lit windows",
+    "mochiId": "O2hJSO1i"
+  },
+  {
+    "word": "bildning",
+    "english": "learning; education; formation",
+    "examples": "Hon värdesätter bildning mer än formell utbildning.\n(She values learning more than formal education.)\n\nMineralens bildning sker vid högt tryck och temperatur.\n(The mineral’s formation occurs under high pressure and temperature.)",
+    "audio": "Hon värdesätter bildning mer än formell utbildning. Mineralens bildning sker vid högt tryck och temperatur.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en bildning, bildningen, bildningar (common noun)",
+    "imageHint": "Books, library shelves, rock strata, microscope, scientific diagrams",
+    "mochiId": "9Dn3hrsX"
+  },
+  {
+    "word": "länk",
+    "english": "link; hyperlink; chain link",
+    "examples": "Skicka mig en länk till artikeln.\n(Send me a link to the article.)\n\nKedjan saknar en länk.\n(The chain is missing a link.)",
+    "audio": "Skicka mig en länk till artikeln. Kedjan saknar en länk.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en länk, länken, länkar (common noun); Mostly web hyperlinks; also chain part; idiom 'weak link'.",
+    "imageHint": "Webpage with a blue hyperlink and metal chain",
+    "mochiId": "ZWB5SnQL"
+  },
+  {
+    "word": "växa",
+    "english": "grow; increase",
+    "examples": "Barnen växer snabbt.\n(The children grow quickly.)\n\nEkonomin växte förra året.\n(The economy grew last year.)",
+    "audio": "Barnen växer snabbt. Ekonomin växte förra året.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "växer/växte/vuxit (irregular verb); Intransitive: use odla for growing plants/crops.",
+    "mochiId": "4OEhhQg9"
+  },
+  {
+    "word": "offentlig",
+    "english": "public, state-run",
+    "examples": "Mötet är offentligt och alla får komma.\n(The meeting is public and everyone may come.)\n\nHan jobbar i den offentliga sektorn.\n(He works in the public sector.)",
+    "audio": "Mötet är offentligt och alla får komma. Han jobbar i den offentliga sektorn.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "offentlig/offentligt/offentliga; offentligare/offentligast (adj); Use for openness and state sector; 'offentligt' = publicly.",
+    "imageHint": "Town hall notice board with public documents",
+    "mochiId": "9e4Sb5la"
+  },
+  {
+    "word": "såväl",
+    "english": "both; as well (as)",
+    "examples": "Hon studerar såväl svenska som norska.\n(She studies both Swedish and Norwegian.)\n\nDet är såväl viktigt som nödvändigt.\n(It is both important and necessary.)",
+    "audio": "Hon studerar såväl svenska som norska. Det är såväl viktigt som nödvändigt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb/conjunction; invariable",
+    "imageHint": "Venn diagram showing both categories joined together",
+    "mochiId": "ZDTnwEZi"
+  },
+  {
+    "word": "våga",
+    "english": "dare; risk",
+    "examples": "Jag vågar inte hoppa från bryggan.\n(I don't dare to jump from the jetty.)\n\nVåga fråga om hjälp när du behöver det.\n(Dare to ask for help when you need it.)",
+    "audio": "Jag vågar inte hoppa från bryggan. Våga fråga om hjälp när du behöver det.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "vågar/vågade/vågat (verb)",
+    "imageHint": "narrow footbridge over deep canyon, stormy sky",
+    "mochiId": "jaICSwhf"
+  },
+  {
+    "word": "vatten",
+    "english": "water; waters",
+    "examples": "Kan jag få ett glas vatten?\n(Can I have a glass of water?)\n\nVattnet i sjön är iskallt.\n(The water in the lake is ice-cold.)",
+    "audio": "Kan jag få ett glas vatten? Vattnet i sjön är iskallt.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett vatten, vattnet, vatten, vattnen (neuter noun)",
+    "imageHint": "clear glass of water on wooden table",
+    "mochiId": "zvgPDTBi"
+  },
+  {
+    "word": "håll",
+    "english": "direction; distance; side stitch; hold! (imp)",
+    "examples": "Åt vilket håll ligger stationen?\n(Which direction is the station?)\n\nHåll i dig!\n(Hold on!)",
+    "audio": "Åt vilket håll ligger stationen? Håll i dig!",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "ett håll, hållet, håll, hållen (neuter noun)",
+    "imageHint": "road sign showing directions viewed from afar",
+    "mochiId": "rNzzXYTM"
+  },
+  {
+    "word": "mänsklig",
+    "english": "human; humane",
+    "examples": "Det är mänskligt att göra misstag.\n(It's human to make mistakes.)\n\nVi behöver ett mer mänskligt bemötande i vården.\n(We need a more humane approach in healthcare.)",
+    "audio": "Det är mänskligt att göra misstag. Vi behöver ett mer mänskligt bemötande i vården.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "mänsklig/mänskligt/mänskliga (adjective)",
+    "imageHint": "Empty hospital corridor with warm lighting and plants",
+    "mochiId": "RSbkexnE"
+  },
+  {
+    "word": "demokrati",
+    "english": "democracy",
+    "examples": "Sverige är en demokrati där medborgarna väljer sina representanter.\n(Sweden is a democracy where citizens elect their representatives.)\n\nVi måste försvara demokratin när den hotas.\n(We must defend democracy when it is threatened.)",
+    "audio": "Sverige är en demokrati där medborgarna väljer sina representanter. Vi måste försvara demokratin när den hotas.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en demokrati, demokratin, demokratier, demokratierna (common noun)",
+    "imageHint": "Parliament building ballot box voting booth national flag",
+    "mochiId": "M60bgG2I"
+  },
+  {
+    "word": "fatta",
+    "english": "understand; get; make (a decision)",
+    "examples": "Jag fattar inte vad du menar.\n(I don't get what you mean.)\n\nStyrelsen fattade beslut om att höja avgiften.\n(The board made a decision to raise the fee.)",
+    "audio": "Jag fattar inte vad du menar. Styrelsen fattade beslut om att höja avgiften.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "fatta/fattar/fattade/fattat (verb)",
+    "imageHint": "Empty parliament chamber, voting board, matchstick catching fire",
+    "mochiId": "Ytqd29sH"
+  },
+  {
+    "word": "jord",
+    "english": "soil; earth; ground; Earth (planet)",
+    "examples": "Plantan trivs i fuktig jord.\n(The plant thrives in moist soil.)\n\nJorden är den tredje planeten från solen.\n(Earth is the third planet from the sun.)",
+    "audio": "Plantan trivs i fuktig jord. Jorden är den tredje planeten från solen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en jord, jorden, jordar, jordarna (common noun)",
+    "imageHint": "Close-up of dark moist soil with small sprouts",
+    "mochiId": "4PxFnUjo"
+  },
+  {
+    "word": "känsla",
+    "english": "feeling; emotion; sense",
+    "examples": "Jag har en känsla av att något är fel.\n(I have a feeling that something is wrong.)\n\nHon har bra känsla för detaljer.\n(She has a good eye for detail.)",
+    "audio": "Jag har en känsla av att något är fel. Hon har bra känsla för detaljer.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en känsla, känslan, känslor, känslorna (common noun)",
+    "imageHint": "abstract watercolor waves, heart icon, warm color palette",
+    "mochiId": "fqh82V0T"
+  },
+  {
+    "word": "förändring",
+    "english": "change; alteration; transformation",
+    "examples": "Vi behöver en förändring i strategin.\n(We need a change in the strategy.)\n\nSmå förändringar kan göra stor skillnad.\n(Small changes can make a big difference.)",
+    "audio": "Vi behöver en förändring i strategin. Små förändringar kan göra stor skillnad.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en förändring, förändringen, förändringar, förändringarna (common noun); Often with göra/införa/genomgå; related verb: förändra.",
+    "imageHint": "Before-and-after room interior showing significant design change",
+    "mochiId": "AqtAShpq"
+  },
+  {
+    "word": "nämna",
+    "english": "mention; name",
+    "examples": "Hon nämnde inte mitt namn i rapporten.\n(She didn't mention my name in the report.)\n\nKan du nämna några exempel?\n(Can you mention some examples?)",
+    "audio": "Hon nämnde inte mitt namn i rapporten. Kan du nämna några exempel?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "nämner/nämnde/nämnt; imperativ: nämn (verb)",
+    "imageHint": "Open document with highlighted name and sticky notes",
+    "mochiId": "G1REhbTK"
+  },
+  {
+    "word": "tyvärr",
+    "english": "unfortunately; I'm afraid",
+    "examples": "Tyvärr kan jag inte komma i kväll.\n(Unfortunately, I can't come tonight.)\n\nDet är tyvärr stängt på söndagar.\n(It's closed on Sundays, unfortunately.)",
+    "audio": "Tyvärr kan jag inte komma i kväll. Det är tyvärr stängt på söndagar.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (no inflection)",
+    "imageHint": "Closed shop sign on rainy evening street",
+    "mochiId": "HxZ0oPJO"
+  },
+  {
+    "word": "enskild",
+    "english": "private; individual; separate",
+    "examples": "Det är en enskild väg.\n(It is a private road.)\n\nVi tar ett enskilt samtal efter mötet.\n(We'll have a private talk after the meeting.)",
+    "audio": "Det är en enskild väg. Vi tar ett enskilt samtal efter mötet.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "enskild/enskilt/enskilda (adjective)",
+    "imageHint": "Private road sign by forest gravel road",
+    "mochiId": "2hhwhNrC"
+  },
+  {
+    "word": "punkt",
+    "english": "point; period/full stop; item",
+    "examples": "Sätt en punkt i slutet av meningen.\n(Put a period at the end of the sentence.)\n\nVi har tre punkter på dagordningen.\n(We have three items on the agenda.)",
+    "audio": "Sätt en punkt i slutet av meningen. Vi har tre punkter på dagordningen.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en punkt, punkten, punkter, punkterna (common noun); Used for list items and punctuation; idiom: 'Punkt slut.'",
+    "imageHint": "Notebook with bulleted list and sentence-ending period",
+    "mochiId": "YpuBY8nE"
+  },
+  {
+    "word": "ändring",
+    "english": "change; modification; amendment",
+    "examples": "Vi gjorde en liten ändring i schemat.\n(We made a small change to the schedule.)\n\nKan du göra en ändring i beställningen?\n(Can you make a change to the order?)",
+    "audio": "Vi gjorde en liten ändring i schemat. Kan du göra en ändring i beställningen?",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "en ändring, ändringen, ändringar (common noun)",
+    "imageHint": "Document pages with red markup and revised sections",
+    "mochiId": "f0kmmBR6"
+  },
+  {
+    "word": "igår",
+    "english": "yesterday",
+    "examples": "Jag glömde nycklarna hemma igår.\n(I forgot my keys at home yesterday.)\n\nMötet var igår klockan tre.\n(The meeting was yesterday at three o'clock.)",
+    "audio": "Jag glömde nycklarna hemma igår. Mötet var igår klockan tre.",
+    "tags": [
+      "swedish"
+    ],
+    "notes": "adverb (invariable); Often with preterite; also spelled 'i går'.",
+    "imageHint": "Wall calendar with yesterday circled, evening light",
+    "mochiId": "G2o7MYRt"
+  }
+]
