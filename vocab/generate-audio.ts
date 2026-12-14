@@ -9,6 +9,11 @@
  *   bun vocab/generate-audio.ts --dry-run --limit 25
  *   bun vocab/generate-audio.ts --deck deck-rivstart-a1a2 --limit 25
  *   bun vocab/generate-audio.ts --all --model eleven_flash_v2_5
+ *   bun vocab/generate-audio.ts --regenerate --all --dry-run
+ *
+ * Example sentences are separated by an ElevenLabs <break> tag so there is a
+ * pause between them (--pause, default 1.0s). The tag is part of the hashed
+ * text, so changing the pause produces new audio keys.
  */
 
 import { Command } from "commander";
@@ -20,6 +25,22 @@ import {
 } from "../utils/server-client";
 
 const ELEVENLABS_BASE = "https://api.elevenlabs.io/v1";
+
+/** Puts an ElevenLabs pause between sentences: "A. B." -> "A. <break/> B." */
+export function withSentencePauses({
+  text,
+  pauseSeconds,
+}: {
+  text: string;
+  pauseSeconds: number;
+}): string {
+  const sentences = text
+    .trim()
+    .split(/(?<=[.!?…])\s+/)
+    .filter(Boolean);
+  if (pauseSeconds <= 0 || sentences.length < 2) return sentences.join(" ");
+  return sentences.join(` <break time="${pauseSeconds.toFixed(1)}s" /> `);
+}
 
 function audioHashKey({
   voiceId,
@@ -112,6 +133,15 @@ async function main() {
       "eleven_multilingual_v2",
     )
     .option("-c, --concurrency <n>", "Parallel requests", "3")
+    .option(
+      "-p, --pause <seconds>",
+      "Pause between example sentences (0 to disable, max 3)",
+      "1.0",
+    )
+    .option(
+      "--regenerate",
+      "Also redo cards that already have audio, if their audio key would change (e.g. new pause)",
+    )
     .option("--dry-run", "Estimate card & character count without generating")
     .action(async (options) => {
       const elevenKey = process.env.ELEVENLABS_API_KEY;
@@ -164,26 +194,48 @@ async function main() {
       };
 
       const modelId: string = options.model;
+      const pauseSeconds = Math.min(3, Math.max(0, Number(options.pause) || 0));
+      const spokenText = (card: ServerCard) =>
+        withSentencePauses({ text: card.audioText ?? "", pauseSeconds });
+      const keyFor = (card: ServerCard) =>
+        audioHashKey({
+          voiceId: pickVoiceForCard(card.id),
+          modelId,
+          text: spokenText(card),
+        });
+
       const client = new MochifyServerClient({ baseUrl, apiToken });
 
-      const allMissing = await client.listCards({
-        deckId: options.deck,
-        missingAudio: true,
-      });
+      let candidates: ServerCard[];
+      if (options.regenerate) {
+        const withText = (await client.listCards({ deckId: options.deck })).filter(
+          (c) => c.audioText?.trim(),
+        );
+        // Without voices we can't compute keys (dry run): count every card.
+        candidates =
+          voiceIds.length > 0
+            ? withText.filter((c) => c.audioKey !== keyFor(c))
+            : withText;
+      } else {
+        candidates = await client.listCards({
+          deckId: options.deck,
+          missingAudio: true,
+        });
+      }
 
       const limitCount = options.all
-        ? allMissing.length
-        : Math.min(allMissing.length, parseInt(options.limit, 10) || 25);
-      const targets = allMissing.slice(0, limitCount);
+        ? candidates.length
+        : Math.min(candidates.length, parseInt(options.limit, 10) || 25);
+      const targets = candidates.slice(0, limitCount);
 
       const totalChars = targets.reduce(
-        (sum, c) => sum + (c.audioText?.trim().length ?? 0),
+        (sum, c) => sum + (c.audioText?.trim() ? spokenText(c).length : 0),
         0,
       );
 
-      console.log(`🎧 Model: ${modelId}`);
+      console.log(`🎧 Model: ${modelId}, pause: ${pauseSeconds}s`);
       console.log(
-        `📊 Missing audio: ${allMissing.length} total, processing ${targets.length} cards (${totalChars.toLocaleString()} chars)`,
+        `📊 ${options.regenerate ? "Needing (re)generation" : "Missing audio"}: ${candidates.length} total, processing ${targets.length} cards (${totalChars.toLocaleString()} chars)`,
       );
 
       if (options.dryRun || targets.length === 0) {
@@ -204,8 +256,8 @@ async function main() {
       await Promise.all(
         targets.map((card, index) =>
           concurrency(async () => {
-            const text = card.audioText?.trim();
-            if (!text) return;
+            if (!card.audioText?.trim()) return;
+            const text = spokenText(card);
 
             const voiceId = pickVoiceForCard(card.id);
             const key = audioHashKey({ voiceId, modelId, text });
