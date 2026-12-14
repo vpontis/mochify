@@ -337,7 +337,10 @@ final class SwipeCardView: UIView, UIGestureRecognizerDelegate {
     // MARK: - UIGestureRecognizerDelegate
 
     func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
-        if touch.view is UIControl { return false }
+        // Keep taps on controls (e.g. the Listen button) from flipping the card,
+        // but let the swipe pan see them so a drag starting on a button still
+        // moves the card. Once the pan begins it cancels the button's touch.
+        if gestureRecognizer is UITapGestureRecognizer, touch.view is UIControl { return false }
         return true
     }
 
