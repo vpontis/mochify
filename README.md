@@ -1,15 +1,16 @@
-# Mochify - Mochi Cards API Client
+# Mochify - Mochi Cards Client & Swedish Flashcards
 
-A TypeScript library and CLI for creating and managing [Mochi](https://mochi.cards) flashcards programmatically, focusing on language learning with spaced repetition.
+TypeScript tools for creating and managing [Mochi](https://mochi.cards) flashcards programmatically, plus a local-first iOS app backed by a Cloudflare Worker sync server. Focused on Swedish language learning with spaced repetition.
 
 ## Features
 
-- 🚀 TypeScript API client for Mochi Cards
+- 🚀 TypeScript API client and CLI for Mochi Cards
 - 🎯 Type-safe API calls with Zod validation
-- 📚 Bulk card creation and management
-- 🗣️ Language learning focused (Swedish alphabet & vocabulary)
+- 📚 AI-powered Swedish vocabulary generation (OpenAI) and bulk sync
 - 📋 Template-based card creation with dynamic fields
-- 🔄 Incremental sync - only creates/updates changed cards
+- 🔄 Incremental sync backend (Cloudflare Workers + D1 + R2)
+- 🗣️ ElevenLabs phrase audio generation, stored in R2 and cached by the app
+- 📱 Native UIKit iOS app (`ios/`) with GRDB + FTS5 + FSRS-5 scheduling
 - ⚡ Built with Bun for fast execution
 
 ## What is Mochi?
@@ -30,15 +31,20 @@ The algorithm schedules reviews based on your performance:
 
 ```bash
 bun install
+bun install --cwd server   # deps for the Cloudflare Worker
 ```
 
 ## Setup
 
-Create a `.env` file with your API keys:
+Copy `.env.template` to `.env` and fill in what you need:
 
 ```env
-MOCHI_API_KEY=your_mochi_api_key_here
-OPENAI_API_KEY=your_openai_api_key_here  # For AI-generated vocab entries
+MOCHI_API_KEY=your_mochi_api_key_here             # Legacy Mochi API
+OPENAI_API_KEY=your_openai_api_key_here           # AI-generated vocab entries
+MOCHIFY_SERVER_URL=http://127.0.0.1:8787          # Cloudflare Worker (local wrangler dev or deployed)
+MOCHIFY_API_TOKEN=dev-secret-token                # Bearer token for the server
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here   # Audio generation
+ELEVENLABS_VOICE_ID=your_swedish_voice_id_here    # Or ELEVENLABS_VOICE_IDS=a,b,c
 ```
 
 - Get your Mochi API key from the [Mochi settings](https://app.mochi.cards/settings/api)
@@ -46,23 +52,32 @@ OPENAI_API_KEY=your_openai_api_key_here  # For AI-generated vocab entries
 
 ## Usage
 
-### CLI Commands
+### Mochi CLI
 
 ```bash
 # List all decks
-bun mochi-client.ts decks
+bun utils/mochi-client.ts list-decks
+
+# Create a deck
+bun utils/mochi-client.ts create-deck "My Deck"
 
 # List cards in a deck
-bun mochi-client.ts cards <deck-id>
+bun utils/mochi-client.ts list-cards --deck <deck-id> --limit 20
 
-# Create a new card
-bun mochi-client.ts create-card <deck-id> "Front content" "Back content"
+# Get a card
+bun utils/mochi-client.ts get-card <card-id>
 
-# Sync Swedish alphabet cards
-bun alphabet/sync-swedish-alphabet.ts
+# Create a card from markdown content
+bun utils/mochi-client.ts create-card <deck-id> "Front content" --tags swedish,vocab
 
-# Sync Swedish vocabulary cards
-bun vocab/sync-swedish-vocabulary.ts
+# Create a Q&A card
+bun utils/mochi-client.ts create-qa <deck-id> "Question?" "Answer"
+
+# Bulk create from a JSON file (array of {question, answer} or {content} items)
+bun utils/mochi-client.ts bulk-create <deck-id> cards.json
+
+# List templates and their field IDs
+bun utils/mochi-client.ts list-templates
 ```
 
 ### API Client Usage
@@ -70,15 +85,15 @@ bun vocab/sync-swedish-vocabulary.ts
 ```typescript
 import { MochiClient } from "./utils/mochi-client";
 
-const client = new MochiClient({ apiKey: process.env.MOCHI_API_KEY });
+const client = new MochiClient(process.env.MOCHI_API_KEY!);
 
 // Get all decks
-const decks = await client.getDecks();
+const decks = await client.listDecks();
 
 // Create a card
 const card = await client.createCard({
   content: "Front of card",
-  deckId: "deck-id",
+  "deck-id": "deck-id",
   tags: ["swedish", "vocabulary"],
 });
 ```
@@ -102,66 +117,6 @@ Mochi uses a powerful template system with Mustache-style syntax:
   - `<<^ field >>...<</ field >>` - Show if field doesn't exist
 - **Dynamic Fields**: Support for text-to-speech, translations, image search, etc.
 
-Example template:
-
-```markdown
-## << Word >>
-
-<<#Translation>>
-Translation: << Translation >>
-<</Translation>>
-
----
-
-<< Definition >>
-
-<<#Example>>
-Example: << Example >>
-<</Example>>
-```
-
-## Templates and Vocabulary Management
-
-This project includes specialized templates and workflows for Swedish language learning:
-
-### Swedish Vocabulary Template
-
-The vocabulary template creates structured cards with:
-
-- **Word**: The Swedish word (primary field)
-- **English**: Translation(s)
-- **Examples**: Context sentences with translations
-- **Audio**: Text-to-speech content
-- **Notes**: Grammar forms and usage notes
-
-Example card structure:
-
-```markdown
-## hej
-
----
-
-hello, hi
-
-**Examples**
-Hej, hur mår du?
-(Hello, how are you?)
-
-Hej på dig också!
-(Hello to you too!)
-
-**Audio**
-Hej, hur mår du? Hej på dig också!
-
-**Notes**
-Common greeting, informal
-```
-
-### Vocabulary Workflow
-
-1. **Add words** with `bun vocab/add-words.ts hej tack fika` (AI generates entries)
-2. **Sync to Mochi** with `bun vocab/sync-swedish-vocabulary.ts`
-
 ### Card Format
 
 Cards use markdown with `---` as side separators:
@@ -178,22 +133,96 @@ Some content here
 Answer or additional information
 ```
 
+## Swedish Vocabulary Workflow
+
+1. **Add words** — AI generates translations, examples, and grammar notes:
+   ```bash
+   bun vocab/add-words.ts hej tack fika
+   bun vocab/add-words.ts --kelly 20                  # Next 20 from frequency list
+   bun vocab/add-words.ts --deck <deck-id> --deck-name "Svenska 1" word1 word2
+   echo "hej tack fika" | bun vocab/add-words.ts      # From stdin
+   ```
+2. **Sync to Mochi** (creates/updates cards from `vocab/swedish-core.json`):
+   ```bash
+   bun vocab/sync-swedish-vocabulary.ts
+   ```
+3. **Or seed the Mochify server** (used by the iOS app):
+   ```bash
+   bun vocab/seed-server.ts --dry-run                 # Preview parsed cards
+   bun vocab/seed-server.ts                           # Seed Swedish Core + Rivstart A1–A2
+   bun vocab/seed-server.ts --file vocab/my.json --deck-id deck-facts --deck-name "General Facts"
+   ```
+4. **Curate a starter deck** from local JSON + Kelly ranks:
+   ```bash
+   bun vocab/curate-starter.ts --dry-run 300
+   ```
+5. **Generate ElevenLabs phrase audio** and upload to R2:
+   ```bash
+   bun vocab/generate-audio.ts --list-voices
+   bun vocab/generate-audio.ts --dry-run --limit 25
+   bun vocab/generate-audio.ts --deck deck-rivstart-a1a2 --limit 25
+   bun vocab/generate-audio.ts --all --model eleven_flash_v2_5
+   ```
+
+## Cloudflare Server (`server/`)
+
+Sync backend and R2 audio storage for the iOS app and CLI tools. See [`server/README.md`](server/README.md) for full setup and endpoint documentation.
+
+```bash
+cd server
+bun install
+bun run db:migrate:local
+echo 'API_TOKEN=dev-secret-token' > .dev.vars
+bun run dev                 # http://127.0.0.1:8787
+bun test
+bun run typecheck
+```
+
+Deployed at `https://learn.pont.is` (Hono + Zod + D1 + R2).
+
+## iOS App (`ios/`)
+
+Native UIKit app (`pontis.learn`, iOS 26+) with local-first GRDB SQLite + FTS5, FSRS-5 scheduling, and swipe review. See [`ios/README.md`](ios/README.md).
+
+```bash
+bun run ios:sim                          # Build, install & launch on Simulator
+bun run ios:device                       # Build, install & launch on connected iPhone
+bun bin/ios/run.ts --device "18 Pro"     # Target a specific device
+bun bin/ios/run.ts --device --build-only # Build for device without installing
+bun bin/ios/run.ts --clean               # Wipe DerivedData before building
+```
+
+`bin/ios/run.ts` reads `MOCHIFY_SERVER_URL` / `MOCHIFY_API_TOKEN` from `.env` and writes the gitignored `ios/Mochify/App/GeneratedConfig.swift` at build time.
+
 ## Project Structure
 
 ```
 mochify/
 ├── utils/
-│   ├── mochi-client.ts         # Main API client and CLI
-│   └── fetch-json.ts           # HTTP utility with Zod validation
-├── utils.ts                    # Shared utilities
+│   ├── mochi-client.ts         # Legacy Mochi API client and CLI
+│   ├── server-client.ts        # Client for the Mochify Cloudflare Worker
+│   ├── fetch-json.ts           # HTTP utility with Zod validation
+│   ├── string.ts               # dedent + formatted JSON writer
+│   └── index.ts                # Barrel exports
 ├── vocab/
-│   ├── add-words.ts            # AI-powered vocab generator
+│   ├── add-words.ts            # AI-powered vocab generator (OpenAI)
+│   ├── sync-swedish-vocabulary.ts # Sync vocabulary to Mochi
+│   ├── seed-server.ts          # Seed Cloudflare server from local JSON decks
+│   ├── curate-starter.ts       # Curate ~300-word starter deck
+│   ├── generate-audio.ts       # ElevenLabs audio -> R2
 │   ├── swedish-core.json       # Core Swedish vocabulary
-│   ├── sync-swedish-vocabulary.ts # Vocabulary sync script
+│   ├── deck-eGLrOJfM.json      # Rivstart A1–A2 deck source
+│   ├── swedish-starter.json    # Curated starter output
 │   └── kelly-swedish.csv       # Swedish frequency list
+├── server/                     # Cloudflare Worker (Hono, D1, R2)
+│   ├── src/                    # index.ts, db.ts, types.ts, routes/
+│   └── migrations/             # D1 schema
+├── ios/                        # Native UIKit iOS app (SwiftPM deps via Xcode)
+├── bin/ios/                    # Build/install/launch scripts for iOS
 ├── templates/
 │   └── swedish-vocabulary-template.md # Vocabulary card template
-└── CLAUDE.md                   # AI assistant instructions
+├── CLAUDE.md                   # AI assistant instructions
+└── .env.template               # Example environment variables
 ```
 
 ## Dependencies
@@ -204,6 +233,7 @@ mochify/
 - **[Commander.js](https://github.com/tj/commander.js)** - CLI framework
 - **[OpenAI](https://github.com/openai/openai-node)** - AI vocab entry generation
 - **[p-limit](https://github.com/sindresorhus/p-limit)** - Concurrent request limiting
+- **[csv-parse](https://csv.js.org/parse/)** - Kelly frequency list parsing
 
 ### Development Dependencies
 
@@ -216,13 +246,14 @@ mochify/
 ### Running Tests
 
 ```bash
-bun test
+bun test --cwd server
+bun run --cwd server typecheck
 ```
 
 ### Code Formatting
 
 ```bash
-bun run prettier --write .
+bunx prettier --write .
 ```
 
 ### Code Style
